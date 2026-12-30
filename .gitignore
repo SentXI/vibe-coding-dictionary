@@ -30,3 +30,6 @@ scripts/check-stats.js
 index.backup-before-redesign.html
 vibe-coding-dictionary.html
 skills-reference/
+
+# ---------- 本地部署包（仅用于上传宝塔，不进仓库） ----------
+deploy/

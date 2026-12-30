@@ -64,6 +64,7 @@ python -m http.server 8899
 | 抓取最新 Trending | `node scripts/fetch-trending.js` |
 | 回填缺失的中文描述 | `node -e 'require("./scripts/translate-desc").backfillDataFiles()'` |
 | 结构与内容校验 | `node scripts/check-layout.js`、`node scripts/check-update.js` |
+| 发版前刷新资源版本号 | `node scripts/bump-asset-version.js`（避开 12 小时静态缓存） |
 
 - **新增词条**：打开 `add-entry.html` 填表生成 `data/terms.js` 并覆盖，或直接编辑 `data/terms.js`（`window.__TERMS = { cats, terms }`）。
 - **校对某条译文**：编辑 `data/desc-zh-cache.json` 中对应仓库的 `zh`，并把 `src` 改为 `manual`，后续抓取不会覆盖。
@@ -73,7 +74,7 @@ python -m http.server 8899
 
 `.github/workflows/topics-daily.yml` 每天北京时间 06:00 依次运行 `fetch-topics.js` → `fetch-trending.js` → `build-seo.js`，有变化则自动提交。服务器端用宝塔计划任务每天 07:00 执行 `server/sync-topics.sh`，从仓库 raw / jsDelivr 双源拉取并校验后覆盖 `data/topics.js` 与 `data/trending.js`。
 
-启用前请在仓库 **Settings → Actions → General → Workflow permissions** 选择 **Read and write permissions**。完整说明见 [`server/Topics每日更新部署说明.md`](server/Topics每日更新部署说明.md)。
+启用前请在仓库 **Settings → Actions → General → Workflow permissions** 选择 **Read and write permissions**。宝塔站点的部署步骤见 [`server/上线更新步骤.md`](server/上线更新步骤.md)，每日更新链路说明见 [`server/Topics每日更新部署说明.md`](server/Topics每日更新部署说明.md)。
 
 ## 部署
 

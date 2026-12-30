@@ -61,7 +61,7 @@ check("移动端字母索引可展开", css.includes(".alpha.open{display:flex}"
 
 /* 4. 资源引用 */
 ["assets/style.css", "assets/app.js", "data/terms.js", "data/skills.js",
- "data/mcp.js", "data/topics.js", "data/trending.js"].forEach(f => check(`引用 ${f}`, html.includes(`href="${f}"`) || html.includes(`src="${f}"`)));
+ "data/mcp.js", "data/topics.js", "data/trending.js"].forEach(f => check(`引用 ${f}`, html.includes(`href="${f}"`) || html.includes(`src="${f}"`) || html.includes(`href="${f}?`) || html.includes(`src="${f}?`)));
 check("FlowLog 统计脚本", html.includes('data-site="se348yww"'));
 check("路由含 trending", js.includes('"dict", "cheat", "skills", "mcp", "topics", "trending"'));
 check("脚本语法", (() => { try { new Function(js); return true; } catch (e) { console.log("  ", e.message); return false; } })());

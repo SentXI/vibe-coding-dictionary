@@ -1,7 +1,7 @@
 #!/bin/bash
 # =========================================================
 # 宝塔计划任务：每日同步 GitHub Topics / Trending 数据到网站目录
-# 用法：bash /www/wwwroot/vibe-dictionary/server/sync-topics.sh
+# 用法：bash /www/scripts/sync-topics.sh
 # 前置条件：GitHub 仓库为公开仓库，且 .github/workflows/topics-daily.yml 已生效
 # =========================================================
 

@@ -21,7 +21,7 @@ add("外链安全属性", html.includes('rel="noopener noreferrer"'));
 
 /* 资源加载顺序 */
 ["assets/style.css","data/terms.js","data/skills.js","data/mcp.js","data/topics.js","data/trending.js","assets/app.js"]
-  .forEach(f => add(`引用 ${f}`, html.includes(`href="${f}"`) || html.includes(`src="${f}"`)));
+  .forEach(f => add(`引用 ${f}`, html.includes(`href="${f}"`) || html.includes(`src="${f}"`) || html.includes(`href="${f}?`) || html.includes(`src="${f}?`)));
 add("数据先于 app.js", html.indexOf("data/trending.js") < html.indexOf("assets/app.js"));
 
 /* 文案与 SEO */

@@ -56,19 +56,19 @@ vibe.sentxi.com/#/topics 与 #/trending 展示最新榜单
 
 ## 第二步：服务器侧（约 3 分钟）
 
-1. 把 `server/sync-topics.sh` 上传到 `/www/wwwroot/vibe-dictionary/server/`（或任意目录），编辑第 8 行：
+1. 把 `server/sync-topics.sh` 上传到 `/www/scripts/`（建议放在网站根目录之外，避免脚本被公网访问），编辑第 8 行：
    ```bash
    REPO="SentXI/vibe-coding-dictionary"
    ```
 2. 先手动执行一次验证：
-   ```bash
-   bash /www/wwwroot/vibe-dictionary/server/sync-topics.sh
-   ```
+```bash
+bash /www/scripts/sync-topics.sh
+```
    看到 `[topics.js]` 与 `[trending.js]` 两行「已同步到」即成功。
 3. 宝塔面板 → **计划任务** → 添加 **Shell 脚本**任务：
    - 任务名称：`同步 GitHub Topics 与 Trending`
    - 执行周期：每天
-   - 脚本内容：`bash /www/wwwroot/vibe-dictionary/server/sync-topics.sh`
+   - 脚本内容：`bash /www/scripts/sync-topics.sh`
    - 建议执行时间：**07:00**（比 Actions 的 06:00 晚 1 小时）
 
 ## 第三步：首次上线网站文件
