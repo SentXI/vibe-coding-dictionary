@@ -12,14 +12,17 @@ permissions:
 jobs:
   update-topics:
     runs-on: ubuntu-latest
+    env:
+      # 仓库为 SHA-256 对象格式，git 初始化需保持一致（checkout v6.0.3+ 也会自动识别，双保险）
+      GIT_DEFAULT_HASH: sha256
     steps:
       - name: Checkout
-        uses: actions/checkout@v4
+        uses: actions/checkout@v7
 
       - name: Setup Node.js
-        uses: actions/setup-node@v4
+        uses: actions/setup-node@v7
         with:
-          node-version: '20'
+          node-version: '22'
 
       - name: Fetch latest GitHub topics
         env:
