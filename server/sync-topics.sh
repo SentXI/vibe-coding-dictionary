@@ -5,7 +5,7 @@
 # 前置条件：GitHub 仓库为公开仓库，且 .github/workflows/topics-daily.yml 已生效
 # =========================================================
 
-WEBROOT="/www/wwwroot/vibe-dictionary"
+WEBROOT="/www/wwwroot/vibe_dictionary"
 REPO="SentXI/vibe-coding-dictionary"   # 与 GitHub 仓库保持一致
 BRANCH="main"
 
