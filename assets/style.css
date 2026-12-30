@@ -122,6 +122,18 @@ body{
   font-size:12.5px;color:var(--muted);white-space:nowrap;overflow:hidden;text-overflow:ellipsis;
 }
 .topbar-actions{display:flex;align-items:center;gap:8px;margin-left:auto;flex-shrink:0}
+.top-co{
+  display:inline-flex;align-items:center;gap:6px;height:36px;padding:0 10px;
+  border:1px solid var(--line);border-radius:var(--r-md);
+  background:var(--surface);color:var(--ink-2);font-size:12px;font-weight:450;line-height:1;
+  text-decoration:none;white-space:nowrap;
+  transition:background-color .15s,border-color .15s,color .15s;
+}
+.top-co:hover{background:var(--surface-2);border-color:var(--line-strong);color:var(--ink)}
+.top-co b{font-weight:650;color:var(--ink)}
+.top-co .co-logo{width:18px;height:18px;border-radius:4px;flex-shrink:0;display:block}
+.top-co .co-short{display:none}
+.top-co .co-arrow{font-size:11px;color:var(--muted);line-height:1}
 .btn{
   display:inline-flex;align-items:center;justify-content:center;gap:6px;
   background:var(--surface);border:1px solid var(--line);border-radius:var(--r-md);
@@ -197,6 +209,23 @@ body{
   font-size:11.5px;color:var(--muted);line-height:1.65;
 }
 .side-foot b{display:block;color:var(--ink);font-size:12px;margin-bottom:3px}
+.side-co{
+  margin-top:10px;padding:12px;border-radius:var(--r-md);
+  background:var(--surface);border:1px solid var(--line);
+  font-size:11.5px;line-height:1.6;color:var(--muted);
+}
+.side-co-head{display:flex;align-items:flex-start;gap:9px}
+.side-co-logo{width:26px;height:26px;border-radius:6px;flex-shrink:0;display:block}
+.side-co-name{display:block;color:var(--ink);font-size:12.5px;font-weight:650;line-height:1.35}
+.side-co-name em{font-style:normal;font-weight:500;font-size:11px;color:var(--muted);margin-left:4px}
+.side-co-tag{display:block;margin-top:3px}
+.side-co-link{
+  display:inline-flex;align-items:center;gap:4px;margin-top:8px;
+  color:var(--accent-ink);font-size:12px;font-weight:600;text-decoration:none;
+  border-bottom:1px solid transparent;
+}
+.side-co-link:hover{border-bottom-color:currentColor}
+.side-co-link span{font-size:11px}
 
 /* 移动端横向导航：桌面隐藏 */
 .mobile-nav{display:none}
@@ -556,6 +585,28 @@ mark{background:var(--mark-bg);color:var(--mark-ink);border-radius:2px;padding:0
   border-radius:3px;padding:1px 5px;color:var(--accent-ink);
 }
 .foot-bottom{margin-top:16px;padding-top:12px;border-top:1px solid var(--line);font-size:11.5px}
+.foot-org{
+  max-width:1400px;margin:0 auto 18px;padding-bottom:16px;border-bottom:1px solid var(--line);
+  display:flex;align-items:center;justify-content:space-between;gap:12px 20px;flex-wrap:wrap;
+}
+.foot-brand{display:inline-flex;align-items:center;gap:11px;text-decoration:none;color:var(--ink)}
+.foot-brand img{width:36px;height:36px;border-radius:9px;flex-shrink:0;display:block}
+.foot-brand b{display:block;font-size:14px;font-weight:700;color:var(--ink);line-height:1.35}
+.foot-brand b em{font-style:normal;font-weight:500;font-size:12px;color:var(--muted);margin-left:5px}
+.foot-tag{display:block;font-size:12px;color:var(--muted);line-height:1.5}
+.foot-site{
+  display:inline-flex;align-items:center;gap:6px;min-height:36px;padding:0 14px;
+  border-radius:var(--r-md);background:var(--accent);color:#fff;
+  font-size:12.5px;font-weight:600;text-decoration:none;white-space:nowrap;
+  transition:background-color .15s;
+}
+.foot-site:hover{background:var(--accent-hover)}
+.foot-site span{font-size:11px}
+:root[data-theme="dark"] .foot-site{color:#0d1421}
+.foot-legal{margin-top:10px;font-size:11.5px;line-height:1.8}
+.foot-legal a{color:var(--ink-2);text-decoration:none;border-bottom:1px solid transparent}
+.foot-legal a:hover{color:var(--accent-ink);border-bottom-color:currentColor}
+.foot-legal .dot{margin:0 5px;color:var(--line-strong)}
 
 /* ---------- 响应式 ---------- */
 @media(max-width:1220px){
@@ -594,6 +645,9 @@ mark{background:var(--mark-bg);color:var(--mark-ink);border-radius:2px;padding:0
   .topbar-inner{padding:0 14px;gap:10px}
   .brand-title{font-size:14.5px}
   .brand-sub{display:none}
+  .top-co .co-full{display:none}
+  .top-co .co-short{display:inline}
+  .top-co{padding:0 8px;gap:5px}
   .print-btn{display:none}
   .stage{padding:16px 12px 48px}
   .view-head{margin-bottom:14px}
@@ -620,7 +674,7 @@ mark{background:var(--mark-bg);color:var(--mark-ink);border-radius:2px;padding:0
 
 @media print{
   body{background:#fff;color:#111}
-  .topbar,.sidebar,.mobile-nav,.search-panel,.alpha-bar,.result-actions,.skip-link{display:none}
+  .topbar,.sidebar,.mobile-nav,.search-panel,.alpha-bar,.result-actions,.skip-link,.foot-org{display:none}
   .app-shell{display:block}
   .stage{padding:0}
   .view[hidden]{display:none!important}

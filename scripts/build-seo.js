@@ -17,6 +17,19 @@ const { cats, terms } = global.window.__TERMS;
 const slug = s => s.toLowerCase().replace(/[^a-z0-9]+/g, "-").replace(/^-|-$/g, "");
 const today = new Date().toISOString().slice(0, 10);
 
+/* 出品方（企业露出）：Organization 结构化数据 */
+const org = {
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": SITE + "#organization",
+  "name": "讯犀（大连）科技有限公司",
+  "alternateName": ["讯犀科技", "SentXI"],
+  "url": "https://www.sentxi.com/",
+  "logo": SITE + "assets/sentxi-logo.svg",
+  "description": "信创国产化运维 · IT 驻场 · 软件定制开发",
+  "brand": { "@type": "Brand", "name": "讯犀科技 SentXI" },
+};
+
 /* ---------- 1. JSON-LD 注入 index.html ---------- */
 const termSet = {
   "@context": "https://schema.org",
@@ -27,6 +40,13 @@ const termSet = {
   "inLanguage": "zh-CN",
   "description": "覆盖 9 大分类的中英对照 AI 编程术语手册，每条词条含一句话定义与使用语境。",
   "dateModified": today,
+  "publisher": {
+    "@type": "Organization",
+    "@id": SITE + "#organization",
+    "name": "讯犀（大连）科技有限公司",
+    "alternateName": "SentXI",
+    "url": "https://www.sentxi.com/",
+  },
   "hasDefinedTerm": terms.map(d => ({
     "@type": "DefinedTerm",
     "name": d.en,
@@ -162,7 +182,7 @@ if (fs.existsSync(trendingPath)) {
   }
 }
 
-const payload = [termSet, skillsList, mcpList, topicsList, trendingList].filter(Boolean);
+const payload = [termSet, org, skillsList, mcpList, topicsList, trendingList].filter(Boolean);
 const jsonldBlock = `<script type="application/ld+json">\n${JSON.stringify(payload, null, 2)}\n</script>`;
 
 const indexPath = path.join(ROOT, "index.html");
@@ -208,6 +228,7 @@ fs.writeFileSync(path.join(ROOT, "llms.txt"),
 > 中英对照的 Vibe Coding（氛围编程）术语手册，收录 ${terms.length} 个词条、${cats.length} 个分类。每个词条含英文名、中文译名、一句话定义与使用语境。内容合并自公开词典与 Anthropic / GitHub / Cursor 官方文档。
 
 站点：${SITE}
+出品方：讯犀（大连）科技有限公司（讯犀科技 SentXI）— 信创国产化运维 · IT 驻场 · 软件定制开发，官网 https://www.sentxi.com/
 更新：${today}
 协议：允许抓取与引用，注明来源即可。
 
