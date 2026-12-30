@@ -70,68 +70,68 @@
 - stripe/agent-toolkit（支付）：Stripe 官方工具包（含 MCP 服务）：文档检索、API 调用与沙箱测试，做支付相关功能时能少踩不少坑。 https://github.com/stripe/agent-toolkit
 - GongRzhe/Office-Word-MCP-Server（文档）：Word 文档读写 MCP：生成与修改 docx，填补「智能体会写 Markdown 但交不出 Word」的空档。 https://github.com/GongRzhe/Office-Word-MCP-Server
 
-## GitHub Topics 每日最新（更新于 2026-12-30 10:52，近 7 天活跃、按星标排序）
-- #vibe-coding pingdotgg/t3code（★117259，TypeScript，推送 2026-12-30）：从任何电脑或手机控制 Claude Code、Codex 等的最佳方式 https://github.com/pingdotgg/t3code
-- #vibe-coding nexu-io/open-design（★114031，TypeScript，推送 2026-12-30）：首个协作式 AI 设计智能体工作空间。本地优先，开源。与您的团队和 AI 智能体一起创建动画、原型、网站、应用程序、仪表板、演示文稿、图像和视频。分享 https://github.com/nexu-io/open-design
-- #vibe-coding KnowifyLab/Understand-Anything（★98269，TypeScript，推送 2026-12-27）：有启发性的图表 > 令人印象深刻的图表。将任何代码转换为交互式知识图谱，您可以对其进行探索、搜索和提问。可与 Claude Code、Codex、Cursor、Copilot、Gemini CLI 等配合使用， https://github.com/KnowifyLab/Understand-Anything
-- #vibe-coding shanraisshan/claude-code-best-practice（★76943，HTML，推送 2026-12-29）：从氛围编程到智能体工程——实践出真知，让 Claude 臻于完美 https://github.com/shanraisshan/claude-code-best-practice
-- #vibe-coding Gathin23/cleanyourtv（★67549，Python，推送 2026-12-29）：通过 Wi-Fi 卸载任何 Android 或 Google TV 的臃肿软件，打造 Apple TV 风格的智能家居。 https://github.com/Gathin23/cleanyourtv
+## GitHub Topics 每日最新（更新于 2026-12-30 11:41，近 7 天活跃、按星标排序）
+- #vibe-coding pingdotgg/t3code（★117314，TypeScript，推送 2026-12-30）：从任何电脑或手机控制 Claude Code、Codex 等的最佳方式 https://github.com/pingdotgg/t3code
+- #vibe-coding nexu-io/open-design（★114037，TypeScript，推送 2026-12-30）：首个协作式 AI 设计智能体工作空间。本地优先，开源。与您的团队和 AI 智能体一起创建动画、原型、网站、应用程序、仪表板、演示文稿、图像和视频。分享 https://github.com/nexu-io/open-design
+- #vibe-coding KnowifyLab/Understand-Anything（★98277，TypeScript，推送 2026-12-27）：有启发性的图表 > 令人印象深刻的图表。将任何代码转换为交互式知识图谱，您可以对其进行探索、搜索和提问。可与 Claude Code、Codex、Cursor、Copilot、Gemini CLI 等配合使用， https://github.com/KnowifyLab/Understand-Anything
+- #vibe-coding shanraisshan/claude-code-best-practice（★76956，HTML，推送 2026-12-30）：从氛围编程到智能体工程——实践出真知，让 Claude 臻于完美 https://github.com/shanraisshan/claude-code-best-practice
+- #vibe-coding Gathin23/cleanyourtv（★67556，Python，推送 2026-12-29）：通过 Wi-Fi 卸载任何 Android 或 Google TV 的臃肿软件，打造 Apple TV 风格的智能家居。 https://github.com/Gathin23/cleanyourtv
 - #vibe-coding upstash/context7（★67138，TypeScript，推送 2026-12-29）：Context7平台 -- AI 智能体的最新文档 https://github.com/upstash/context7
-- #agent-skills morluto/rea（★515801，TypeScript，推送 2026-12-30）：对任何事物进行逆向工程，重塑一切。从应用程序行为到原生二进制文件，对任何内容进行逆向工程。Discord：https://discord.gg/reatools https://github.com/morluto/rea
-- #agent-skills garrytan/gstack（★146433，TypeScript，推送 2026-12-29）：您可以信赖的由智能体编写的代码：针对Claude Code和其他编码智能体的审核、QA、破坏性命令防护以及附带自身证据的PR。 https://github.com/garrytan/gstack
-- #agent-skills Leonxlnx/taste-skill（★135065，JavaScript，推送 2026-12-28）：让编码智能体更具特色的技能：艺术指导、参考图像以及浏览器检查，而非通用 AI 页面 https://github.com/Leonxlnx/taste-skill
-- #agent-skills pbakaus/impeccable（★133119，Rust，推送 2026-12-29）：适用于您的编码智能体的设计词汇。使用“润色”和“加粗”进行引导，使用“点评”和“审核”进行审阅，在交付之前发现 AI 瑕疵。 https://github.com/pbakaus/impeccable
-- #agent-skills paperclipai/paperclip（★125327，TypeScript，推送 2026-12-30）：每个人都在工作中用来管理代理的开源应用程序 https://github.com/paperclipai/paperclip
-- #agent-skills heygen-com/hyperframes（★116426，TypeScript，推送 2026-12-30）：开源 AI 视频编辑器：使用 Claude Code、Codex 或 HyperFrames Studio 应用编辑您的素材，创建和重制任何视频。编写 HTML，渲染 MP4。由 HeyGen 提供。 https://github.com/heygen-com/hyperframes
-- #mcp morluto/rea（★515803，TypeScript，推送 2026-12-30）：对任何事物进行逆向工程，重塑一切。从应用程序行为到原生二进制文件，对任何内容进行逆向工程。Discord：https://discord.gg/reatools https://github.com/morluto/rea
-- #mcp affaan-m/ECC（★331785，JavaScript，推送 2026-12-29）：代理工具性能优化系统。针对Claude Code、Codex、Opencode、Cursor等工具的技能、直觉、记忆、安全性和研究优先开发。 https://github.com/affaan-m/ECC
-- #mcp n8n-io/n8n（★215991，TypeScript，推送 2026-12-30）：具备原生人工智能功能的公平代码工作流自动化平台。将可视化构建与自定义代码相结合，支持自托管或云端，提供 400 多种集成。 https://github.com/n8n-io/n8n
-- #mcp Significant-Gravitas/AutoGPT（★188820，Python，推送 2026-12-30）：AutoGPT为您提供一支由人工智能专家组成的团队，负责研究、内容、销售和运营。使用托管平台，或使用您自己的基础设施和模型访问权限进行自托管。 https://github.com/Significant-Gravitas/AutoGPT
-- #mcp Graphify-Labs/graphify（★166562，Python，推送 2026-12-29）：将任何代码库及其文档、SQL 架构、配置文件和 PDF 文件转换为可查询的知识图谱。适用于 Claude Code、Cursor、Codex 和 Gemini CLI 的 /graphify 技能：本地确定性 AST 解析，e https://github.com/Graphify-Labs/graphify
-- #mcp farion1231/cc-switch（★165065，Rust，推送 2026-12-30）：一款跨平台桌面多合一助手，适用于 Claude Code、Codex、OpenCode、DeepSeek Harness 等。唯一官方网站：ccswitch.io https://github.com/farion1231/cc-switch
-- #claude-code morluto/rea（★515803，TypeScript，推送 2026-12-30）：对任何事物进行逆向工程，重塑一切。从应用程序行为到原生二进制文件，对任何内容进行逆向工程。Discord：https://discord.gg/reatools https://github.com/morluto/rea
-- #claude-code affaan-m/ECC（★331786，JavaScript，推送 2026-12-29）：代理工具性能优化系统。针对Claude Code、Codex、Opencode、Cursor等工具的技能、直觉、记忆、安全性和研究优先开发。 https://github.com/affaan-m/ECC
-- #claude-code NousResearch/hermes-agent（★277580，Python，推送 2026-12-30）：与您共同成长的代理商 https://github.com/NousResearch/hermes-agent
-- #claude-code stablyai/orca（★223399，TypeScript，推送 2026-12-30）：Orca 让您可以使用自己的订阅（例如 Claude Code、Grok、Agy、Codex）来运行一组机器人。适用于桌面端、移动端和远程运行时。 https://github.com/stablyai/orca
-- #claude-code nextlevelbuilder/ui-ux-pro-max-skill（★175880，Python，推送 2026-12-29）：一种 AI 技能，为跨多个平台构建专业的 UI/UX 提供设计智能。 https://github.com/nextlevelbuilder/ui-ux-pro-max-skill
-- #claude-code Graphify-Labs/graphify（★166563，Python，推送 2026-12-29）：将任何代码库及其文档、SQL 架构、配置文件和 PDF 文件转换为可查询的知识图谱。适用于 Claude Code、Cursor、Codex 和 Gemini CLI 的 /graphify 技能：本地确定性 AST 解析，e https://github.com/Graphify-Labs/graphify
-- #ai-coding rtk-ai/rtk（★91728，Rust，推送 2026-12-29）：CLI 代理，可将常见开发命令的 LLM token 消耗量降低 60-90%。单个Rust二进制文件，零依赖项 https://github.com/rtk-ai/rtk
-- #ai-coding sickn33/agentic-awesome-skills（★55921，Python，推送 2026-12-29）：超过 4,039 项可重复使用的人工智能代理技能，适用于 Claude Code、Codex、Cursor 和 Gemini CLI。AAS Core 新增了本地目录发现、代理所有选择和计划预览功能。CLI、MCP 和插件。 https://github.com/sickn33/agentic-awesome-skills
+- #agent-skills morluto/rea（★515869，TypeScript，推送 2026-12-30）：对任何事物进行逆向工程，重塑一切。从应用程序行为到原生二进制文件，对任何内容进行逆向工程。Discord：https://discord.gg/reatools https://github.com/morluto/rea
+- #agent-skills garrytan/gstack（★146436，TypeScript，推送 2026-12-29）：您可以信赖的由智能体编写的代码：针对Claude Code和其他编码智能体的审核、QA、破坏性命令防护以及附带自身证据的PR。 https://github.com/garrytan/gstack
+- #agent-skills Leonxlnx/taste-skill（★135084，JavaScript，推送 2026-12-28）：让编码智能体更具特色的技能：艺术指导、参考图像以及浏览器检查，而非通用 AI 页面 https://github.com/Leonxlnx/taste-skill
+- #agent-skills pbakaus/impeccable（★133156，Rust，推送 2026-12-29）：适用于您的编码智能体的设计词汇。使用“润色”和“加粗”进行引导，使用“点评”和“审核”进行审阅，在交付之前发现 AI 瑕疵。 https://github.com/pbakaus/impeccable
+- #agent-skills addyosmani/agent-skills（★127457，JavaScript，推送 2026-12-30）：Production-grade engineering skills for AI coding agents. https://github.com/addyosmani/agent-skills
+- #agent-skills paperclipai/paperclip（★125337，TypeScript，推送 2026-12-30）：每个人都在工作中用来管理代理的开源应用程序 https://github.com/paperclipai/paperclip
+- #mcp morluto/rea（★515869，TypeScript，推送 2026-12-30）：对任何事物进行逆向工程，重塑一切。从应用程序行为到原生二进制文件，对任何内容进行逆向工程。Discord：https://discord.gg/reatools https://github.com/morluto/rea
+- #mcp affaan-m/ECC（★331808，JavaScript，推送 2026-12-29）：代理工具性能优化系统。针对Claude Code、Codex、Opencode、Cursor等工具的技能、直觉、记忆、安全性和研究优先开发。 https://github.com/affaan-m/ECC
+- #mcp n8n-io/n8n（★215997，TypeScript，推送 2026-12-30）：具备原生人工智能功能的公平代码工作流自动化平台。将可视化构建与自定义代码相结合，支持自托管或云端，提供 400 多种集成。 https://github.com/n8n-io/n8n
+- #mcp Significant-Gravitas/AutoGPT（★188821，Python，推送 2026-12-30）：AutoGPT为您提供一支由人工智能专家组成的团队，负责研究、内容、销售和运营。使用托管平台，或使用您自己的基础设施和模型访问权限进行自托管。 https://github.com/Significant-Gravitas/AutoGPT
+- #mcp Graphify-Labs/graphify（★166580，Python，推送 2026-12-29）：将任何代码库及其文档、SQL 架构、配置文件和 PDF 文件转换为可查询的知识图谱。适用于 Claude Code、Cursor、Codex 和 Gemini CLI 的 /graphify 技能：本地确定性 AST 解析，e https://github.com/Graphify-Labs/graphify
+- #mcp farion1231/cc-switch（★165077，Rust，推送 2026-12-30）：一款跨平台桌面多合一助手，适用于 Claude Code、Codex、OpenCode、DeepSeek Harness 等。唯一官方网站：ccswitch.io https://github.com/farion1231/cc-switch
+- #claude-code morluto/rea（★515869，TypeScript，推送 2026-12-30）：对任何事物进行逆向工程，重塑一切。从应用程序行为到原生二进制文件，对任何内容进行逆向工程。Discord：https://discord.gg/reatools https://github.com/morluto/rea
+- #claude-code affaan-m/ECC（★331808，JavaScript，推送 2026-12-29）：代理工具性能优化系统。针对Claude Code、Codex、Opencode、Cursor等工具的技能、直觉、记忆、安全性和研究优先开发。 https://github.com/affaan-m/ECC
+- #claude-code NousResearch/hermes-agent（★277605，Python，推送 2026-12-30）：与您共同成长的代理商 https://github.com/NousResearch/hermes-agent
+- #claude-code stablyai/orca（★223553，TypeScript，推送 2026-12-30）：Orca 让您可以使用自己的订阅（例如 Claude Code、Grok、Agy、Codex）来运行一组机器人。适用于桌面端、移动端和远程运行时。 https://github.com/stablyai/orca
+- #claude-code nextlevelbuilder/ui-ux-pro-max-skill（★175913，Python，推送 2026-12-29）：一种 AI 技能，为跨多个平台构建专业的 UI/UX 提供设计智能。 https://github.com/nextlevelbuilder/ui-ux-pro-max-skill
+- #claude-code Graphify-Labs/graphify（★166580，Python，推送 2026-12-29）：将任何代码库及其文档、SQL 架构、配置文件和 PDF 文件转换为可查询的知识图谱。适用于 Claude Code、Cursor、Codex 和 Gemini CLI 的 /graphify 技能：本地确定性 AST 解析，e https://github.com/Graphify-Labs/graphify
+- #ai-coding rtk-ai/rtk（★91739，Rust，推送 2026-12-29）：CLI 代理，可将常见开发命令的 LLM token 消耗量降低 60-90%。单个Rust二进制文件，零依赖项 https://github.com/rtk-ai/rtk
+- #ai-coding sickn33/agentic-awesome-skills（★55925，Python，推送 2026-12-29）：超过 4,039 项可重复使用的人工智能代理技能，适用于 Claude Code、Codex、Cursor 和 Gemini CLI。AAS Core 新增了本地目录发现、代理所有选择和计划预览功能。CLI、MCP 和插件。 https://github.com/sickn33/agentic-awesome-skills
 - #ai-coding codewhale-hq/Codewhale（★41313，Rust，推送 2026-12-30）：适用于终端、网页和桌面的开源代理。我们始终欢迎您的贡献！ https://github.com/codewhale-hq/Codewhale
-- #ai-coding medusajs/medusa（★37965，TypeScript，推送 2026-12-30）：面向智能体和开发商的全球最灵活的商务平台 https://github.com/medusajs/medusa
+- #ai-coding medusajs/medusa（★37967，TypeScript，推送 2026-12-30）：面向智能体和开发商的全球最灵活的商务平台 https://github.com/medusajs/medusa
 - #ai-coding tirth8205/code-review-graph（★33329，Python，推送 2026-12-29）：面向 MCP 和 CLI 的本地优先代码智能图。构建代码库的持久映射，使 AI 编码工具仅读取重要内容，并在代码评审和大型代码库中实现基准化的上下文缩减。 https://github.com/tirth8205/code-review-graph
-- #ai-coding oraios/serena（★32624，Python，推送 2026-12-28）：一款功能强大的 MCP 工具包，用于编程，提供语义检索和编辑功能——您的代理的 IDE https://github.com/oraios/serena
-- #coding-agent ccch1mneyyy/dsh-Go（★84832，Dart，推送 2026-12-30）：dsh-go — DeepSeek Harness Claude Code Codex Antigravity等Agent装进口袋：手机本机运行，也能遥控你的电脑。 https://github.com/ccch1mneyyy/dsh-Go
-- #coding-agent openinterpreter/openinterpreter（★69157，Rust，推送 2026-12-28）：适用于您的桌面和终端的免费开源 AI 智能体。Claude Cowork 和 ChatGPT Work 的替代方案，通过 OpenRouter、本地模型或您自己的提供商运行开源模型。 https://github.com/openinterpreter/openinterpreter
-- #coding-agent hesreallyhim/awesome-claude-code（★61059，Python，推送 2026-12-30）：这是为最优秀的代理人精心挑选的一系列顶级资源，由编码伙伴中无可争议的冠军 Claude Code 提供，来自 Anthropic PBC 无往不胜的团队（无关联关系）。 https://github.com/hesreallyhim/awesome-claude-code
-- #coding-agent codewhale-hq/Codewhale（★41316，Rust，推送 2026-12-29）：适用于终端、网页和桌面的开源代理。我们始终欢迎您的贡献！ https://github.com/codewhale-hq/Codewhale
-- #coding-agent QwenLM/qwen-code（★31683，TypeScript，推送 2026-12-30）：适用于终端、IDE、桌面、浏览器和聊天的开源 AI 编码智能体——MCP、子代理、技能、多模型（OpenAI/Anthropic/Gemini/Qwen）和 SDK。 https://github.com/QwenLM/qwen-code
-- #coding-agent OthmanAdi/planning-with-files（★28867，Python，推送 2026-12-29）：Planning with Files (PWF) 是一种面向 AI 编程代理的 Markdown 规划技能。在上下文重置后恢复工作，将并行任务分开，并记录已测试的内容。可与 Claude Code、Codex 配合使用， https://github.com/OthmanAdi/planning-with-files
-- #context-engineering Snailclimb/JavaGuide（★160043，JavaScript，推送 2026-12-29）：从 Java 面试到后端 + AI 全栈开发，覆盖 Java、Go、Python、计算机基础、数据库、分布式、高并发、系统设计、AI 应用开发和 AI 编程。 https://github.com/Snailclimb/JavaGuide
-- #context-engineering infiniflow/ragflow（★96714，Go，推送 2026-12-30）：RAGFlow 是一个原生于代理的数据库：一个检索增强生成 (RAG) 引擎，已发展成为上下文基础设施。 https://github.com/infiniflow/ragflow
-- #context-engineering headroomlabs-ai/headroom（★82762，Python，推送 2026-12-30）：在工具输出、日志、文件和 RAG 块送达 LLM 之前对其进行压缩。编码智能体的 token 数减少 20%，JSON 的 token 数减少 60-95%，但答案不变。库、代理、MCP 服务器。 https://github.com/headroomlabs-ai/headroom
-- #context-engineering Fission-AI/OpenSpec（★78074，TypeScript，推送 2026-12-29）：面向人工智能编码助手的规范驱动开发（SDD）。 https://github.com/Fission-AI/OpenSpec
-- #context-engineering shanraisshan/claude-code-best-practice（★76938，HTML，推送 2026-12-29）：从氛围编程到智能体工程——实践出真知，让 Claude 臻于完美 https://github.com/shanraisshan/claude-code-best-practice
-- #context-engineering bmad-code-org/BMAD-METHOD（★57513，Python，推送 2026-12-28）：敏捷人工智能驱动开发的突破性方法 https://github.com/bmad-code-org/BMAD-METHOD
-- #spec-driven-development Fission-AI/OpenSpec（★78074，TypeScript，推送 2026-12-29）：面向人工智能编码助手的规范驱动开发（SDD）。 https://github.com/Fission-AI/OpenSpec
-- #spec-driven-development bmad-code-org/BMAD-METHOD（★57513，Python，推送 2026-12-28）：敏捷人工智能驱动开发的突破性方法 https://github.com/bmad-code-org/BMAD-METHOD
+- #ai-coding oraios/serena（★32625，Python，推送 2026-12-28）：一款功能强大的 MCP 工具包，用于编程，提供语义检索和编辑功能——您的代理的 IDE https://github.com/oraios/serena
+- #coding-agent ccch1mneyyy/dsh-Go（★84923，Dart，推送 2026-12-30）：dsh-go — DeepSeek Harness Claude Code Codex Antigravity等Agent装进口袋：手机本机运行，也能遥控你的电脑。 https://github.com/ccch1mneyyy/dsh-Go
+- #coding-agent openinterpreter/openinterpreter（★69158，Rust，推送 2026-12-28）：适用于您的桌面和终端的免费开源 AI 智能体。Claude Cowork 和 ChatGPT Work 的替代方案，通过 OpenRouter、本地模型或您自己的提供商运行开源模型。 https://github.com/openinterpreter/openinterpreter
+- #coding-agent hesreallyhim/awesome-claude-code（★61063，Python，推送 2026-12-30）：这是为最优秀的代理人精心挑选的一系列顶级资源，由编码伙伴中无可争议的冠军 Claude Code 提供，来自 Anthropic PBC 无往不胜的团队（无关联关系）。 https://github.com/hesreallyhim/awesome-claude-code
+- #coding-agent codewhale-hq/Codewhale（★41313，Rust，推送 2026-12-30）：适用于终端、网页和桌面的开源代理。我们始终欢迎您的贡献！ https://github.com/codewhale-hq/Codewhale
+- #coding-agent QwenLM/qwen-code（★31688，TypeScript，推送 2026-12-30）：适用于终端、IDE、桌面、浏览器和聊天的开源 AI 编码智能体——MCP、子代理、技能、多模型（OpenAI/Anthropic/Gemini/Qwen）和 SDK。 https://github.com/QwenLM/qwen-code
+- #coding-agent OthmanAdi/planning-with-files（★28868，Python，推送 2026-12-29）：Planning with Files (PWF) 是一种面向 AI 编程代理的 Markdown 规划技能。在上下文重置后恢复工作，将并行任务分开，并记录已测试的内容。可与 Claude Code、Codex 配合使用， https://github.com/OthmanAdi/planning-with-files
+- #context-engineering Snailclimb/JavaGuide（★160045，JavaScript，推送 2026-12-29）：从 Java 面试到后端 + AI 全栈开发，覆盖 Java、Go、Python、计算机基础、数据库、分布式、高并发、系统设计、AI 应用开发和 AI 编程。 https://github.com/Snailclimb/JavaGuide
+- #context-engineering infiniflow/ragflow（★96776，Go，推送 2026-12-30）：RAGFlow 是一个原生于代理的数据库：一个检索增强生成 (RAG) 引擎，已发展成为上下文基础设施。 https://github.com/infiniflow/ragflow
+- #context-engineering headroomlabs-ai/headroom（★82768，Python，推送 2026-12-30）：在工具输出、日志、文件和 RAG 块送达 LLM 之前对其进行压缩。编码智能体的 token 数减少 20%，JSON 的 token 数减少 60-95%，但答案不变。库、代理、MCP 服务器。 https://github.com/headroomlabs-ai/headroom
+- #context-engineering Fission-AI/OpenSpec（★78078，TypeScript，推送 2026-12-29）：面向人工智能编码助手的规范驱动开发（SDD）。 https://github.com/Fission-AI/OpenSpec
+- #context-engineering shanraisshan/claude-code-best-practice（★76956，HTML，推送 2026-12-30）：从氛围编程到智能体工程——实践出真知，让 Claude 臻于完美 https://github.com/shanraisshan/claude-code-best-practice
+- #context-engineering bmad-code-org/BMAD-METHOD（★57517，Python，推送 2026-12-28）：敏捷人工智能驱动开发的突破性方法 https://github.com/bmad-code-org/BMAD-METHOD
+- #spec-driven-development Fission-AI/OpenSpec（★78078，TypeScript，推送 2026-12-29）：面向人工智能编码助手的规范驱动开发（SDD）。 https://github.com/Fission-AI/OpenSpec
+- #spec-driven-development bmad-code-org/BMAD-METHOD（★57517，Python，推送 2026-12-28）：敏捷人工智能驱动开发的突破性方法 https://github.com/bmad-code-org/BMAD-METHOD
 - #spec-driven-development zeromicro/go-zero（★33490，Go，推送 2026-12-30）：一款云原生 Go 微服务框架，配备提升工作效率的 CLI 工具。 https://github.com/zeromicro/go-zero
-- #spec-driven-development google/elephant-goldfish-model（★28672，Python，推送 2026-12-29）：用于使用代理设计和审查软件的开源插件 https://github.com/google/elephant-goldfish-model
-- #spec-driven-development open-gsd/gsd-core（★12711，JavaScript，推送 2026-12-30）：以规范为导向的工作流，将 AI 编码智能体从规划阶段带到经过验证的交付阶段。Claude Code 和其他运行时。 https://github.com/open-gsd/gsd-core
+- #spec-driven-development google/elephant-goldfish-model（★28674，Python，推送 2026-12-29）：用于使用代理设计和审查软件的开源插件 https://github.com/google/elephant-goldfish-model
+- #spec-driven-development open-gsd/gsd-core（★12712，JavaScript，推送 2026-12-30）：以规范为导向的工作流，将 AI 编码智能体从规划阶段带到经过验证的交付阶段。Claude Code 和其他运行时。 https://github.com/open-gsd/gsd-core
 - #spec-driven-development Gentleman-Programming/gentle-ai（★10155，Go，推送 2026-12-30）：Gentle-AI 可配置您已在使用的 AI 编程代理：Claude Code、Cursor、OpenCode、Codex、Pi 等。选择持久记忆、有机驱动开发、精选技能、MCP 服务器、个人 https://github.com/Gentleman-Programming/gentle-ai
 
-## GitHub Trending 每日热榜（更新于 2026-12-30 10:55）
-- #1 0x0funky/agent-sprite-forge（★13293，今日 +2086，Python）：Agent 的技能可以将请求转化为 2D 游戏画面：角色、动作、地图，现在还可以转化为您可以在浏览器中游玩的完整游戏。 https://github.com/0x0funky/agent-sprite-forge
-- #2 BitterSecurity/Decepticon（★30567，今日 +2508，Python）：用于红队的自主黑客智能体 https://github.com/BitterSecurity/Decepticon
-- #3 Thysrael/Horizon（★23919，今日 +1197，Python）：📡 您的个人 AI 新闻雷达。少些噪音，多些信号。| 用 AI 构建你专属的新闻雷达 https://github.com/Thysrael/Horizon
-- #4 thisnick/agent-wechat（★5259，今日 +1877，Rust）：适用于桌面端、命令行界面、API 和 AI 智能体的开源微信客户端替代方案（OpenClaw）· 开源微信客户端 https://github.com/thisnick/agent-wechat
-- #5 shinyobjectz/raea（★7989，今日 +295，TypeScript）：Render Anything引擎：告诉您的AI要制作什么。视频、动态图形、3D 和游戏，以 React 和 TypeScript 的形式呈现，在您自己的 GPU 上渲染。Rust + Bevy、macOS、Linux 和 Windows。 https://github.com/shinyobjectz/raea
-- #6 infiniflow/ragflow（★96750，今日 +280，Go）：RAGFlow 是一个原生于代理的数据库：一个检索增强生成 (RAG) 引擎，已发展成为上下文基础设施。 https://github.com/infiniflow/ragflow
-- #7 Panniantong/Agent-Reach（★130426，今日 +1676，Python）：让您的 AI 智能体拥有“眼睛”，能够“看到”整个互联网。阅读和搜索 Twitter、Reddit、YouTube、GitHub、哔哩哔哩、小红书——一个 CLI，零 API 费用。 https://github.com/Panniantong/Agent-Reach
-- #8 mattpocock/skills（★360988，今日 +1134，Shell）：真正工程师的技能。直接来自我的.agents目录。 https://github.com/mattpocock/skills
-- #9 pbakaus/impeccable（★133124，今日 +561，Rust）：适用于您的编码智能体的设计词汇。使用“润色”和“加粗”进行引导，使用“点评”和“审核”进行审阅，在交付之前发现 AI 瑕疵。 https://github.com/pbakaus/impeccable
-- #10 HeyPuter/everything（★17705，今日 +692，JavaScript）：我们正在从零开始重建并开源世界的软件。 https://github.com/HeyPuter/everything
-- #11 NousResearch/hermes-agent（★277580，今日 +390，Python）：与您共同成长的代理商 https://github.com/NousResearch/hermes-agent
+## GitHub Trending 每日热榜（更新于 2026-12-30 11:41）
+- #1 0x0funky/agent-sprite-forge（★13391，今日 +2086，Python）：Agent 的技能可以将请求转化为 2D 游戏画面：角色、动作、地图，现在还可以转化为您可以在浏览器中游玩的完整游戏。 https://github.com/0x0funky/agent-sprite-forge
+- #2 BitterSecurity/Decepticon（★30635，今日 +2508，Python）：用于红队的自主黑客智能体 https://github.com/BitterSecurity/Decepticon
+- #3 Thysrael/Horizon（★23971，今日 +1197，Python）：📡 您的个人 AI 新闻雷达。少些噪音，多些信号。| 用 AI 构建你专属的新闻雷达 https://github.com/Thysrael/Horizon
+- #4 thisnick/agent-wechat（★5320，今日 +1877，Rust）：适用于桌面端、命令行界面、API 和 AI 智能体的开源微信客户端替代方案（OpenClaw）· 开源微信客户端 https://github.com/thisnick/agent-wechat
+- #5 shinyobjectz/raea（★8040，今日 +295，TypeScript）：Render Anything引擎：告诉您的AI要制作什么。视频、动态图形、3D 和游戏，以 React 和 TypeScript 的形式呈现，在您自己的 GPU 上渲染。Rust + Bevy、macOS、Linux 和 Windows。 https://github.com/shinyobjectz/raea
+- #6 infiniflow/ragflow（★96776，今日 +280，Go）：RAGFlow 是一个原生于代理的数据库：一个检索增强生成 (RAG) 引擎，已发展成为上下文基础设施。 https://github.com/infiniflow/ragflow
+- #7 Panniantong/Agent-Reach（★130487，今日 +1676，Python）：让您的 AI 智能体拥有“眼睛”，能够“看到”整个互联网。阅读和搜索 Twitter、Reddit、YouTube、GitHub、哔哩哔哩、小红书——一个 CLI，零 API 费用。 https://github.com/Panniantong/Agent-Reach
+- #8 mattpocock/skills（★361057，今日 +1134，Shell）：真正工程师的技能。直接来自我的.agents目录。 https://github.com/mattpocock/skills
+- #9 pbakaus/impeccable（★133156，今日 +561，Rust）：适用于您的编码智能体的设计词汇。使用“润色”和“加粗”进行引导，使用“点评”和“审核”进行审阅，在交付之前发现 AI 瑕疵。 https://github.com/pbakaus/impeccable
+- #10 HeyPuter/everything（★17773，今日 +692，JavaScript）：我们正在从零开始重建并开源世界的软件。 https://github.com/HeyPuter/everything
+- #11 NousResearch/hermes-agent（★277605，今日 +390，Python）：与您共同成长的代理商 https://github.com/NousResearch/hermes-agent
 
 ## 完整词条内容
 见 https://vibe.sentxi.com/llms-full.txt（纯 Markdown，含全部词条定义）。
