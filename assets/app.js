@@ -641,15 +641,15 @@
   /* ---------- 视图路由与导航 ---------- */
   (function initRouter(){
     const TABS = ["dict", "cheat", "skills", "mcp", "topics", "trending"];
-    const topbar = document.getElementById("topbar");
     const mobileNav = document.getElementById("mobileNav");
     const views = Array.from(document.querySelectorAll(".view"));
     const navLinks = Array.from(document.querySelectorAll("[data-nav]"));
 
+    /* 顶栏高度由 CSS 变量按断点给定；这里只测量移动端横向导航高度，供锚点滚动留白使用。
+       注意不要把顶栏与移动导航高度回写到 --topbar-h，否则 .topbar 的 height 会自引用递增。 */
     function syncBarHeights(){
-      if(!topbar) return;
       const mh = mobileNav && getComputedStyle(mobileNav).display !== "none" ? mobileNav.offsetHeight : 0;
-      document.documentElement.style.setProperty("--topbar-h", (topbar.offsetHeight + mh) + "px");
+      document.documentElement.style.setProperty("--mnav-h", mh + "px");
     }
     syncBarHeights();
     addEventListener("resize", syncBarHeights);

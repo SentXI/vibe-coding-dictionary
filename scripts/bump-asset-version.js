@@ -17,7 +17,7 @@ const V = new Intl.DateTimeFormat("zh-CN", {
 let html = fs.readFileSync(FILE, "utf8");
 let n = 0;
 html = html.replace(
-  /((?:href|src)="(?:assets\/style\.css|assets\/app\.js|data\/(?:terms|skills|mcp|topics|trending)\.js))\?v=\d+"/g,
+  /((?:href|src)="(?:assets\/style\.css|assets\/app\.js|data\/(?:terms|skills|mcp|topics|trending)\.js))\?v=[0-9a-z]+"/g,
   (m, base) => { n++; return `${base}?v=${V}"`; }
 );
 fs.writeFileSync(FILE, html, "utf8");
