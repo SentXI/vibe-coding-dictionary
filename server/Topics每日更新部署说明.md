@@ -46,7 +46,7 @@ vibe.sentxi.com/#/topics 与 #/trending 展示最新榜单
    git add .
    git commit -m "init vibe coding dictionary"
    git branch -M main
-   git remote add origin https://github.com/你的用户名/vibe-coding-dictionary.git
+   git remote add origin https://github.com/SentXI/vibe-coding-dictionary.git
    git push -u origin main
    ```
 3. 进入仓库 → **Actions** 标签 → 左侧 **Daily GitHub Topics & Trending** → 点 **Run workflow** 手动跑一次，确认绿色成功，且 `data/topics.js` 与 `data/trending.js` 的更新时间变为当天。
@@ -58,7 +58,7 @@ vibe.sentxi.com/#/topics 与 #/trending 展示最新榜单
 
 1. 把 `server/sync-topics.sh` 上传到 `/www/wwwroot/vibe-dictionary/server/`（或任意目录），编辑第 8 行：
    ```bash
-   REPO="你的用户名/vibe-coding-dictionary"
+   REPO="SentXI/vibe-coding-dictionary"
    ```
 2. 先手动执行一次验证：
    ```bash

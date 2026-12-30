@@ -6,7 +6,7 @@
 # =========================================================
 
 WEBROOT="/www/wwwroot/vibe-dictionary"
-REPO="YOUR_GITHUB_USER/YOUR_REPO"   # ← 改成你的 GitHub 仓库，例如 sentxi/vibe-coding-dictionary
+REPO="SentXI/vibe-coding-dictionary"   # 与 GitHub 仓库保持一致
 BRANCH="main"
 
 sync_one() {
