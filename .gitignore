@@ -1,0 +1,32 @@
+# ---------- 依赖 / 日志 / 临时文件 ----------
+node_modules/
+*.log
+tmp/
+*.tmp
+
+# ---------- 系统与编辑器 ----------
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+*.swp
+
+# ---------- 敏感配置（含真实密码，禁止提交） ----------
+.env
+.env.*
+server/api/config.php
+server/sql/init.sql
+
+# ---------- 已废弃的本地统计方案（含服务器路径与建表/部署说明，不随站点公开） ----------
+server/api/
+server/sql/
+server/nginx-snippet.conf
+server/部署教程.md
+scripts/check-stats.js
+
+# ---------- 本地备份与调研草稿（保留在本地，不进入仓库） ----------
+*.backup-*.html
+*.backup-*.js
+index.backup-before-redesign.html
+vibe-coding-dictionary.html
+skills-reference/

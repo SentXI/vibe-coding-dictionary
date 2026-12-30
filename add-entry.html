@@ -1,0 +1,227 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Vibe Coding 词典 · 新增词条</title>
+<style>
+  :root{
+    --bg:#0a0d13; --bg-soft:#0f141d; --card:#121823; --line:#1f2937; --line-soft:#18202c;
+    --txt:#dbe4f0; --txt-dim:#8a97aa; --txt-faint:#5c6b80;
+    --accent:#5eead4; --danger:#f87171; --mono:ui-monospace,Menlo,Consolas,monospace;
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  body{
+    background:var(--bg); color:var(--txt); font-size:15px; line-height:1.7;
+    font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","PingFang SC","Microsoft YaHei",sans-serif;
+    -webkit-font-smoothing:antialiased;
+  }
+  .wrap{max-width:760px;margin:0 auto;padding:48px 24px 80px}
+  .kicker{font-family:var(--mono);font-size:11.5px;letter-spacing:.18em;text-transform:uppercase;color:var(--accent);margin-bottom:12px}
+  h1{font-size:28px;font-weight:800;margin-bottom:8px}
+  .sub{color:var(--txt-dim);margin-bottom:30px}
+  .sub a{color:var(--accent);text-decoration:none}
+  .sub a:hover{text-decoration:underline}
+  .card{background:var(--card);border:1px solid var(--line-soft);border-radius:10px;padding:22px;margin-bottom:18px}
+  .row{display:flex;gap:14px;flex-wrap:wrap}
+  .field{flex:1;min-width:220px;margin-bottom:14px}
+  label{display:block;font-size:12.5px;color:var(--txt-dim);margin-bottom:6px}
+  label b{color:var(--accent);font-weight:600}
+  input[type=text],select,textarea{
+    width:100%;background:var(--bg-soft);border:1px solid var(--line);border-radius:8px;
+    padding:10px 12px;color:var(--txt);font-size:14px;font-family:inherit;outline:none;
+    transition:border-color .15s;
+  }
+  textarea{min-height:76px;resize:vertical;line-height:1.6}
+  input:focus,select:focus,textarea:focus{border-color:rgba(94,234,212,.5)}
+  .check{display:flex;align-items:center;gap:8px;font-size:13.5px;color:var(--txt-dim);cursor:pointer;user-select:none}
+  .check input{accent-color:var(--accent);width:15px;height:15px;cursor:pointer}
+  .btn{
+    background:var(--bg-soft);border:1px solid var(--line);color:var(--txt-dim);border-radius:8px;
+    padding:10px 18px;font-size:13.5px;font-family:inherit;cursor:pointer;transition:.15s;white-space:nowrap;
+  }
+  .btn:hover{color:var(--txt);border-color:#2c3a4d}
+  .btn-primary{background:rgba(94,234,212,.12);border-color:rgba(94,234,212,.45);color:var(--accent)}
+  .btn-primary:hover{background:rgba(94,234,212,.2);color:var(--accent)}
+  .actions{display:flex;gap:10px;flex-wrap:wrap;margin-top:4px}
+  .msg{margin-top:14px;font-size:13px;padding:10px 14px;border-radius:8px;display:none}
+  .msg.ok{display:block;background:rgba(52,211,153,.1);border:1px solid rgba(52,211,153,.35);color:#34d399}
+  .msg.err{display:block;background:rgba(248,113,113,.08);border:1px solid rgba(248,113,113,.3);color:var(--danger)}
+  pre{
+    font-family:var(--mono);font-size:12px;color:var(--txt-dim);background:var(--bg-soft);
+    border:1px solid var(--line-soft);border-radius:8px;padding:14px;overflow:auto;max-height:280px;
+  }
+  .stats{font-family:var(--mono);font-size:12px;color:var(--txt-faint);margin-bottom:20px}
+  .stats b{color:var(--accent);font-weight:600}
+  .hint{font-size:12.5px;color:var(--txt-faint);margin-top:10px}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <div class="kicker">Vibe Coding Dictionary · Editor</div>
+  <h1>新增词条</h1>
+  <p class="sub">填完表单 → 生成新的 <code>data/terms.js</code> → 覆盖原文件 → 刷新 <a href="index.html" target="_blank">词典页</a> 即可见。</p>
+  <div class="stats">当前：<b id="statTerms">—</b> 词条 · <b id="statCats">—</b> 分类</div>
+
+  <div class="card">
+    <div class="row">
+      <div class="field">
+        <label>英文术语 <b>*</b></label>
+        <input type="text" id="f-en" placeholder="如：Ralph Loop">
+      </div>
+      <div class="field">
+        <label>中文译名 <b>*</b></label>
+        <input type="text" id="f-zh" placeholder="如：拉尔夫循环">
+      </div>
+    </div>
+    <div class="row">
+      <div class="field">
+        <label>分类 <b>*</b></label>
+        <select id="f-cat"></select>
+      </div>
+      <div class="field" style="flex:0 0 auto;display:flex;align-items:flex-end;padding-bottom:14px">
+        <label class="check"><input type="checkbox" id="f-pin"> 置顶到分类首位</label>
+      </div>
+    </div>
+    <div class="field">
+      <label>一句话定义 <b>*</b></label>
+      <textarea id="f-def" placeholder="它是什幺、解决什幺问题，一两句话说清。"></textarea>
+    </div>
+    <div class="field" style="margin-bottom:4px">
+      <label>使用语境 / 背景（可选）</label>
+      <textarea id="f-note" placeholder="来源、典型场景、容易混淆的对照概念等。"></textarea>
+    </div>
+  </div>
+
+  <div class="card">
+    <label style="margin-bottom:10px">预览（将写入 terms 数组末尾）</label>
+    <pre id="preview">{ }</pre>
+    <div class="actions" style="margin-top:16px">
+      <button class="btn btn-primary" id="btnSave">保存并下载 terms.js</button>
+      <button class="btn" id="btnCopy">复制 JSON</button>
+      <button class="btn" id="btnClear">清空表单</button>
+    </div>
+    <div class="msg" id="msg"></div>
+    <p class="hint">浏览器无法直接改写本地文件：点「保存并下载」后，用下载得到的 <code>terms.js</code> 覆盖 <code>data/terms.js</code> 即完成更新。</p>
+  </div>
+</div>
+
+<script src="data/terms.js"></script>
+<script>
+const CATS = window.__TERMS.cats;
+const DATA = window.__TERMS.terms;
+
+document.getElementById("statTerms").textContent = DATA.length;
+document.getElementById("statCats").textContent = CATS.length;
+
+// 分类下拉
+document.getElementById("f-cat").innerHTML =
+  `<option value="">— 选择分类 —</option>` +
+  CATS.map(c => `<option value="${c.id}">${c.zh}（${c.en}）</option>`).join("");
+
+const F = id => document.getElementById(id);
+const FIELDS = ["en","zh","cat","def","note"];
+
+function currentEntry(){
+  const e = {en:F("f-en").value.trim(), zh:F("f-zh").value.trim(), cat:F("f-cat").value};
+  if(!e.en || !e.zh || !e.cat) return null;
+  e.def = F("f-def").value.trim();
+  if(!e.def) return null;
+  e.note = F("f-note").value.trim();
+  if(!e.note) delete e.note;
+  if(F("f-pin").checked) e.pin = 1;
+  return e;
+}
+
+function refresh(){
+  const e = currentEntry();
+  F("preview").textContent = e ? JSON.stringify(e, null, 2) : "{ }";
+}
+
+FIELDS.forEach(id => {
+  const el = F("f-" + id);
+  el.addEventListener("input", refresh);
+  el.addEventListener("change", refresh);
+});
+
+function showMsg(type, text){
+  const m = F("msg");
+  m.className = "msg " + type;
+  m.textContent = text;
+}
+
+// 组装完整的新 terms.js（格式与原文件一致）
+function buildTermsJs(entry){
+  const all = DATA.concat([entry]);
+  const fmt = arr => arr.map(d =>
+    JSON.stringify(d, null, 2).split("\n").map((l,i)=> i===0 ? l : "    " + l).join("\n")
+  ).join(",\n");
+  return `/* =========================================================
+ * Vibe Coding 词典 · 数据文件
+ * 新增/修改词条只需编辑下面的 terms 数组，每个对象字段：
+ *   en   英文术语（必填）
+ *   zh   中文译名（必填）
+ *   cat  分类 id，取值见 cats（必填）
+ *   def  一句话定义（必填）
+ *   note 使用语境/背景（可选）
+ *   pin  置顶到分类首位（可选，1 = 置顶）
+ * ========================================================= */
+window.__TERMS = {
+  cats: [
+` + fmt(CATS) + `
+  ],
+  terms: [
+` + fmt(all) + `
+  ]
+};
+`;
+}
+
+F("btnSave").onclick = async () => {
+  const e = currentEntry();
+  if(!e){ showMsg("err", "英文术语、中文译名、分类、定义都是必填项。"); return; }
+  const dup = DATA.find(d => d.en.toLowerCase() === e.en.toLowerCase());
+  if(dup){ showMsg("err", `已存在同名词条「${dup.en}」，如需更新请直接编辑 data/terms.js。`); return; }
+  const content = buildTermsJs(e);
+  const blob = new Blob([content], {type:"text/javascript;charset=utf-8"});
+  if(window.showSaveFilePicker){
+    try{
+      const handle = await window.showSaveFilePicker({
+        suggestedName: "terms.js",
+        types: [{description:"JS 数据文件", accept:{"text/javascript":[".js"]}}]
+      });
+      const w = await handle.createWritable();
+      await w.write(blob); await w.close();
+      showMsg("ok", "已保存到所选位置，覆盖 data/terms.js 后刷新词典页即可生效。");
+      return;
+    }catch(err){
+      if(err.name === "AbortError") return; // 用户取消
+    }
+  }
+  const a = document.createElement("a");
+  a.href = URL.createObjectURL(blob);
+  a.download = "terms.js";
+  a.click();
+  URL.revokeObjectURL(a.href);
+  showMsg("ok", "已开始下载 terms.js（含新词条，共 " + (DATA.length+1) + " 条），用其覆盖 data/terms.js 即可。");
+};
+
+F("btnCopy").onclick = () => {
+  const e = currentEntry();
+  if(!e){ showMsg("err", "请先完整填写必填项。"); return; }
+  navigator.clipboard.writeText(JSON.stringify(e, null, 2))
+    .then(()=> showMsg("ok", "JSON 已复制到剪贴板。"))
+    .catch(()=> showMsg("err", "复制失败，请手动从预览框复制。"));
+};
+
+F("btnClear").onclick = () => {
+  FIELDS.forEach(id => F("f-" + id).value = "");
+  F("f-pin").checked = false;
+  F("msg").className = "msg";
+  refresh();
+};
+
+refresh();
+</script>
+</body>
+</html>
