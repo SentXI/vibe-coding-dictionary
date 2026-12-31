@@ -13,27 +13,60 @@ BACKUP_DIR="/www/backup/vibe_dictionary_data"   # 备份放在网站目录之外
 REPO="SentXI/vibe-coding-dictionary"   # 与 GitHub 仓库保持一致
 BRANCH="main"
 
+# 提取文件里的「更新时间：YYYY-MM-DD HH:MM」用于比较新旧（格式固定，可直接字符串比较）
+extract_ts() {
+  grep -m1 "更新时间" "$1" 2>/dev/null | sed 's/.*更新时间：//; s/（.*//' | tr -d '\r'
+}
+
 sync_one() {
   local FILE="$1" MARK="$2"
   local TARGET="$WEBROOT/data/$FILE"
   local TMP="/tmp/vc-${FILE}-$$.js"
-  local URLS=(
-    "https://raw.githubusercontent.com/$REPO/$BRANCH/data/$FILE"
-    "https://cdn.jsdelivr.net/gh/$REPO@$BRANCH/data/$FILE"
-  )
+  local TARGET_TS=""
+  [ -f "$TARGET" ] && TARGET_TS="$(extract_ts "$TARGET")"
+
+  # 源按可信度排序：raw 实时、API 实时、jsDelivr 有 12h CDN 缓存（仅作兜底）
   local OK=0
-  for URL in "${URLS[@]}"; do
-    if curl -fsSL --connect-timeout 12 --max-time 45 "$URL" -o "$TMP"; then
-      if grep -q "$MARK" "$TMP"; then
-        OK=1
-        echo "[$FILE] 下载成功：$URL"
-        break
-      fi
+  for SRC in raw api jsdelivr; do
+    rm -f "$TMP"
+    case "$SRC" in
+      raw)
+        URL="https://raw.githubusercontent.com/$REPO/$BRANCH/data/$FILE"
+        curl -fsSL --connect-timeout 12 --max-time 45 "$URL" -o "$TMP" || true
+        ;;
+      api)
+        URL="https://api.github.com/repos/$REPO/contents/data/$FILE?ref=$BRANCH"
+        curl -fsSL --connect-timeout 12 --max-time 45 \
+          -H "Accept: application/vnd.github.raw" -H "User-Agent: sentxi-sync" \
+          "$URL" -o "$TMP" || true
+        ;;
+      jsdelivr)
+        URL="https://cdn.jsdelivr.net/gh/$REPO@$BRANCH/data/$FILE"
+        # 先请求 purge 让 CDN 主动回源，失败也不影响后续下载
+        curl -fsS --connect-timeout 10 --max-time 20 "https://purge.jsdelivr.net/gh/$REPO@$BRANCH/data/$FILE" >/dev/null 2>&1 || true
+        curl -fsSL --connect-timeout 12 --max-time 45 "$URL" -o "$TMP" || true
+        ;;
+    esac
+
+    if [ ! -s "$TMP" ] || ! grep -q "$MARK" "$TMP"; then
+      echo "[$FILE] $SRC 源不可用，尝试下一个源"
+      continue
     fi
-    echo "[$FILE] 失败，尝试下一个源：$URL"
+
+    # 新鲜度校验：CDN 可能返回旧缓存，禁止用旧数据覆盖线上新数据
+    local NEW_TS; NEW_TS="$(extract_ts "$TMP")"
+    if [ -n "$TARGET_TS" ] && [ -n "$NEW_TS" ] && [ "$NEW_TS" \< "$TARGET_TS" ]; then
+      echo "[$FILE] $SRC 源内容偏旧（$NEW_TS < 线上 $TARGET_TS），丢弃该源"
+      continue
+    fi
+
+    OK=1
+    echo "[$FILE] 下载成功：$URL（更新时间 $NEW_TS）"
+    break
   done
+
   if [ "$OK" -ne 1 ]; then
-    echo "[$FILE] ERROR: 所有源均失败，保留线上旧数据不动"
+    echo "[$FILE] ERROR: 所有源均失败或内容偏旧，保留线上旧数据不动"
     rm -f "$TMP"
     return 1
   fi
