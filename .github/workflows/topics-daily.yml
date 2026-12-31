@@ -2,8 +2,9 @@ name: Daily GitHub Topics & Trending
 
 on:
   schedule:
-    # 北京时间每日 06:00（UTC 前一日 22:00）
-    - cron: '0 22 * * *'
+    # 北京时间每日 04:00（UTC 前一日 20:00）
+    # GitHub 的 schedule 触发常有 1~5 小时延迟，故提前到凌晨；服务器端每 30 分钟轮询同步兜底
+    - cron: '0 20 * * *'
   workflow_dispatch:  # 支持在 GitHub 页面手动触发
 
 permissions:

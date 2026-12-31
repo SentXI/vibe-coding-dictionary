@@ -10,7 +10,7 @@
 
 - **六个视图**：词典 / 速查 / Skills / MCP / Topics / 热榜；桌面端左侧索引栏，移动端顶部横向导航，每个视图有独立 Hash 链接（如 `#/mcp`、`#/trending`）。
 - **好用的检索**：多关键词 AND 匹配、30 组别名映射、英文编辑距离容错、防抖搜索建议、↑↓/Enter/Esc 键盘操作、命中高亮、零结果相近词推荐；支持 `/` 聚焦与 `?q=` 带词检索。
-- **每日自动更新**：GitHub Actions 每天北京时间 06:00 抓取 8 个 Topics（近 7 天活跃、按星标取前 6）与 Trending 今日 / 本周 / 本月三榜，自动重建 SEO 文件并提交回仓库。
+- **每日自动更新**：GitHub Actions 每天北京时间 04:00 抓取 8 个 Topics（近 7 天活跃、按星标取前 6）与 Trending 今日 / 本周 / 本月三榜，自动重建 SEO 文件并提交回仓库；服务器端每 30 分钟轮询同步，兜底 Actions 定时延迟。
 - **简介中文化**：Topics 与热榜的仓库英文描述自动译为中文并按 `repo + 描述指纹` 缓存，页面默认中文、悬停可看英文原文，也可一键切回英文；译错可手动校对缓存。
 - **亮 / 暗主题**：CSS 变量驱动，跟随系统并可手动切换；亮暗两套配色均满足 WCAG AA 对比度（实测最低 4.71:1 / 6.12:1）。
 - **可读性细节**：舒适 / 紧凑行距切换、词条索引行布局、`prefers-reduced-motion`、`:focus-visible` 焦点环、skip-link、打印 / 导出 PDF 样式。
@@ -72,7 +72,7 @@ python -m http.server 8899
 
 ## 每日自动更新
 
-`.github/workflows/topics-daily.yml` 每天北京时间 06:00 依次运行 `fetch-topics.js` → `fetch-trending.js` → `build-seo.js`，有变化则自动提交。服务器端用宝塔计划任务每天 07:00 执行 `server/sync-topics.sh`，从仓库 raw / jsDelivr 双源拉取并校验后覆盖 `data/topics.js` 与 `data/trending.js`。
+`.github/workflows/topics-daily.yml` 每天北京时间 04:00 依次运行 `fetch-topics.js` → `fetch-trending.js` → `build-seo.js`，有变化则自动提交。服务器端用宝塔计划任务每 30 分钟执行 `server/sync-topics.sh`（`*/30 * * * *`），从仓库 raw / jsDelivr 双源拉取并校验，内容有变化才覆盖 `data/topics.js` 与 `data/trending.js`。因为 GitHub Actions 的 schedule 触发经常延迟 1~5 小时，靠服务器高频轮询兜底，比单次 07:00 同步更可靠。
 
 启用前请在仓库 **Settings → Actions → General → Workflow permissions** 选择 **Read and write permissions**。宝塔站点的部署步骤见 [`server/上线更新步骤.md`](server/上线更新步骤.md)，每日更新链路说明见 [`server/Topics每日更新部署说明.md`](server/Topics每日更新部署说明.md)。
 

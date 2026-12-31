@@ -1,11 +1,15 @@
 #!/bin/bash
 # =========================================================
-# 宝塔计划任务：每日同步 GitHub Topics / Trending 数据到网站目录
+# 宝塔计划任务：定时同步 GitHub Topics / Trending 数据到网站目录
 # 用法：bash /www/scripts/sync-topics.sh
+# 建议：宝塔计划任务每 30 分钟执行一次（*/30 * * * *）
+#       GitHub Actions 的 schedule 触发常有数小时延迟，单次 07:00 同步会漏掉当天更新；
+#       高频轮询 + 内容不变不覆盖，可做到 Actions 完成后半小时内自动上线。
 # 前置条件：GitHub 仓库为公开仓库，且 .github/workflows/topics-daily.yml 已生效
 # =========================================================
 
 WEBROOT="/www/wwwroot/vibe_dictionary"
+BACKUP_DIR="/www/backup/vibe_dictionary_data"   # 备份放在网站目录之外，避免被公网访问
 REPO="SentXI/vibe-coding-dictionary"   # 与 GitHub 仓库保持一致
 BRANCH="main"
 
@@ -33,7 +37,15 @@ sync_one() {
     rm -f "$TMP"
     return 1
   fi
-  if [ -f "$TARGET" ]; then cp -f "$TARGET" "$TARGET.bak"; fi
+  if [ -f "$TARGET" ] && cmp -s "$TMP" "$TARGET"; then
+    echo "[$FILE] 内容无变化，跳过覆盖"
+    rm -f "$TMP"
+    return 0
+  fi
+  if [ -f "$TARGET" ]; then
+    mkdir -p "$BACKUP_DIR"
+    cp -f "$TARGET" "$BACKUP_DIR/$FILE.bak"
+  fi
   mv -f "$TMP" "$TARGET"
   echo "[$FILE] 已同步到 $TARGET ($(wc -c < "$TARGET") bytes)"
 }
