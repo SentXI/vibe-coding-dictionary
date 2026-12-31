@@ -2,12 +2,12 @@
  * Vibe Coding 词典 · GitHub Topics 每日最新
  * 自动生成，请勿手改：node scripts/fetch-topics.js
  * 口径：近 7 天有推送，按 stars 降序，每个 topic 取前 6 个
- * 更新时间：2026-12-30 11:41（北京时间）
+ * 更新时间：2026-12-31 10:10（北京时间）
  * 字段：id / zh / en / color / total / stale / items[repo,stars,lang,pushed,desc,descZh?]
  * ========================================================= */
 window.__TOPICS = {
-  "updated": "2026-12-30 11:41",
-  "fetchedAt": "2026-12-30T03:41:12.761Z",
+  "updated": "2026-12-31 10:10",
+  "fetchedAt": "2026-12-31T02:10:05.592Z",
   "windowDays": 7,
   "perTopic": 6,
   "source": "GitHub Search API (sort=stars, pushed:>since)",
@@ -17,28 +17,28 @@ window.__TOPICS = {
       "zh": "氛围编程",
       "en": "Vibe Coding",
       "color": "#5eead4",
-      "total": 1516,
+      "total": 1509,
       "stale": false,
       "items": [
         {
           "repo": "pingdotgg/t3code",
-          "stars": 117314,
+          "stars": 118529,
           "lang": "TypeScript",
-          "pushed": "2026-12-30",
+          "pushed": "2026-12-31",
           "desc": "The best way to control Claude Code, Codex and more from any computer or phone",
           "descZh": "从任何电脑或手机控制 Claude Code、Codex 等的最佳方式"
         },
         {
           "repo": "nexu-io/open-design",
-          "stars": 114037,
+          "stars": 114158,
           "lang": "TypeScript",
-          "pushed": "2026-12-30",
+          "pushed": "2026-12-31",
           "desc": "The 1st Collaborative AI Design Agent Workspace. Local-first and open source. Create motion, prototypes, websites, apps, dashboards, presentations, images, and videos with your team and AI agents. Sha",
           "descZh": "首个协作式 AI 设计智能体工作空间。本地优先，开源。与您的团队和 AI 智能体一起创建动画、原型、网站、应用程序、仪表板、演示文稿、图像和视频。分享"
         },
         {
           "repo": "KnowifyLab/Understand-Anything",
-          "stars": 98277,
+          "stars": 98439,
           "lang": "TypeScript",
           "pushed": "2026-12-27",
           "desc": "Graphs that teach > graphs that impress. Turn any code into an interactive knowledge graph you can explore, search, and ask questions about. Works with Claude Code, Codex, Cursor, Copilot, Gemini CLI,",
@@ -46,7 +46,7 @@ window.__TOPICS = {
         },
         {
           "repo": "shanraisshan/claude-code-best-practice",
-          "stars": 76956,
+          "stars": 77136,
           "lang": "HTML",
           "pushed": "2026-12-30",
           "desc": "from vibe coding to agentic engineering - practice makes claude perfect",
@@ -54,7 +54,7 @@ window.__TOPICS = {
         },
         {
           "repo": "Gathin23/cleanyourtv",
-          "stars": 67556,
+          "stars": 67770,
           "lang": "Python",
           "pushed": "2026-12-29",
           "desc": "Debloat any Android or Google TV over Wi-Fi and get an Apple TV-style home.",
@@ -62,9 +62,9 @@ window.__TOPICS = {
         },
         {
           "repo": "upstash/context7",
-          "stars": 67138,
+          "stars": 67182,
           "lang": "TypeScript",
-          "pushed": "2026-12-29",
+          "pushed": "2026-12-30",
           "desc": "Context7 Platform -- Up-to-date docs for AI agents",
           "descZh": "Context7平台 -- AI 智能体的最新文档"
         }
@@ -75,12 +75,12 @@ window.__TOPICS = {
       "zh": "智能体技能",
       "en": "Agent Skills",
       "color": "#a78bfa",
-      "total": 15608,
+      "total": 15648,
       "stale": false,
       "items": [
         {
           "repo": "morluto/rea",
-          "stars": 515869,
+          "stars": 517282,
           "lang": "TypeScript",
           "pushed": "2026-12-30",
           "desc": "Reverse engineer anything, Reimagine everything. RE anything from app behavior down to native binaries. Discord: https://discord.gg/reatools",
@@ -88,15 +88,15 @@ window.__TOPICS = {
         },
         {
           "repo": "garrytan/gstack",
-          "stars": 146436,
+          "stars": 146594,
           "lang": "TypeScript",
-          "pushed": "2026-12-29",
+          "pushed": "2026-12-30",
           "desc": "Ship agent-written code you can trust: review, QA, a destructive-command guard and PRs that carry their own evidence, for Claude Code and other coding agents.",
           "descZh": "您可以信赖的由智能体编写的代码：针对Claude Code和其他编码智能体的审核、QA、破坏性命令防护以及附带自身证据的PR。"
         },
         {
           "repo": "Leonxlnx/taste-skill",
-          "stars": 135084,
+          "stars": 135521,
           "lang": "JavaScript",
           "pushed": "2026-12-28",
           "desc": "Agent skills that give coding agents taste: art direction, reference images and a browser check instead of generic AI pages",
@@ -104,7 +104,7 @@ window.__TOPICS = {
         },
         {
           "repo": "pbakaus/impeccable",
-          "stars": 133156,
+          "stars": 134071,
           "lang": "Rust",
           "pushed": "2026-12-29",
           "desc": "The design vocabulary for your coding agent. Steer with polish and bolder, review with critique and audit, catch AI slop before it ships.",
@@ -112,16 +112,17 @@ window.__TOPICS = {
         },
         {
           "repo": "addyosmani/agent-skills",
-          "stars": 127457,
+          "stars": 127600,
           "lang": "JavaScript",
           "pushed": "2026-12-30",
-          "desc": "Production-grade engineering skills for AI coding agents."
+          "desc": "Production-grade engineering skills for AI coding agents.",
+          "descZh": "AI 编码智能体的生产级工程技能。"
         },
         {
           "repo": "paperclipai/paperclip",
-          "stars": 125337,
+          "stars": 125737,
           "lang": "TypeScript",
-          "pushed": "2026-12-30",
+          "pushed": "2026-12-31",
           "desc": "The open-source app everyone uses to manage agents at work",
           "descZh": "每个人都在工作中用来管理代理的开源应用程序"
         }
@@ -132,12 +133,12 @@ window.__TOPICS = {
       "zh": "模型上下文协议",
       "en": "Model Context Protocol",
       "color": "#fbbf24",
-      "total": 39971,
+      "total": 40173,
       "stale": false,
       "items": [
         {
           "repo": "morluto/rea",
-          "stars": 515869,
+          "stars": 517282,
           "lang": "TypeScript",
           "pushed": "2026-12-30",
           "desc": "Reverse engineer anything, Reimagine everything. RE anything from app behavior down to native binaries. Discord: https://discord.gg/reatools",
@@ -145,39 +146,39 @@ window.__TOPICS = {
         },
         {
           "repo": "affaan-m/ECC",
-          "stars": 331808,
+          "stars": 332284,
           "lang": "JavaScript",
-          "pushed": "2026-12-29",
+          "pushed": "2026-12-30",
           "desc": "The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development for Claude Code, Codex, Opencode, Cursor and beyond.",
           "descZh": "代理工具性能优化系统。针对Claude Code、Codex、Opencode、Cursor等工具的技能、直觉、记忆、安全性和研究优先开发。"
         },
         {
           "repo": "n8n-io/n8n",
-          "stars": 215997,
+          "stars": 216085,
           "lang": "TypeScript",
-          "pushed": "2026-12-30",
+          "pushed": "2026-12-31",
           "desc": "Fair-code workflow automation platform with native AI capabilities. Combine visual building with custom code, self-host or cloud, 400+ integrations.",
           "descZh": "具备原生人工智能功能的公平代码工作流自动化平台。将可视化构建与自定义代码相结合，支持自托管或云端，提供 400 多种集成。"
         },
         {
           "repo": "Significant-Gravitas/AutoGPT",
-          "stars": 188821,
+          "stars": 188835,
           "lang": "Python",
-          "pushed": "2026-12-30",
+          "pushed": "2026-12-31",
           "desc": "AutoGPT gives you a team of AI experts for research, content, sales, and operations. Use the managed platform or self-host with your own infrastructure and model access.",
           "descZh": "AutoGPT为您提供一支由人工智能专家组成的团队，负责研究、内容、销售和运营。使用托管平台，或使用您自己的基础设施和模型访问权限进行自托管。"
         },
         {
           "repo": "Graphify-Labs/graphify",
-          "stars": 166580,
+          "stars": 167202,
           "lang": "Python",
-          "pushed": "2026-12-29",
+          "pushed": "2026-12-30",
           "desc": "Turn any codebase, with its docs, SQL schemas, configs, and PDFs, into a queryable knowledge graph. A /graphify skill for Claude Code, Cursor, Codex, and Gemini CLI: local deterministic AST parsing, e",
           "descZh": "将任何代码库及其文档、SQL 架构、配置文件和 PDF 文件转换为可查询的知识图谱。适用于 Claude Code、Cursor、Codex 和 Gemini CLI 的 /graphify 技能：本地确定性 AST 解析，e"
         },
         {
           "repo": "farion1231/cc-switch",
-          "stars": 165077,
+          "stars": 165324,
           "lang": "Rust",
           "pushed": "2026-12-30",
           "desc": "A cross-platform desktop All-in-One assistant for Claude Code, Codex, OpenCode,DeepSeek Harness and more. Only official website: ccswitch.io",
@@ -190,12 +191,12 @@ window.__TOPICS = {
       "zh": "Claude Code",
       "en": "Claude Code CLI",
       "color": "#f87171",
-      "total": 33516,
+      "total": 33479,
       "stale": false,
       "items": [
         {
           "repo": "morluto/rea",
-          "stars": 515869,
+          "stars": 517282,
           "lang": "TypeScript",
           "pushed": "2026-12-30",
           "desc": "Reverse engineer anything, Reimagine everything. RE anything from app behavior down to native binaries. Discord: https://discord.gg/reatools",
@@ -203,31 +204,31 @@ window.__TOPICS = {
         },
         {
           "repo": "affaan-m/ECC",
-          "stars": 331808,
+          "stars": 332284,
           "lang": "JavaScript",
-          "pushed": "2026-12-29",
+          "pushed": "2026-12-30",
           "desc": "The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development for Claude Code, Codex, Opencode, Cursor and beyond.",
           "descZh": "代理工具性能优化系统。针对Claude Code、Codex、Opencode、Cursor等工具的技能、直觉、记忆、安全性和研究优先开发。"
         },
         {
           "repo": "NousResearch/hermes-agent",
-          "stars": 277605,
+          "stars": 278259,
           "lang": "Python",
-          "pushed": "2026-12-30",
+          "pushed": "2026-12-31",
           "desc": "The agent that grows with you",
           "descZh": "与您共同成长的代理商"
         },
         {
           "repo": "stablyai/orca",
-          "stars": 223553,
+          "stars": 226150,
           "lang": "TypeScript",
-          "pushed": "2026-12-30",
+          "pushed": "2026-12-31",
           "desc": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.",
           "descZh": "Orca 让您可以使用自己的订阅（例如 Claude Code、Grok、Agy、Codex）来运行一组机器人。适用于桌面端、移动端和远程运行时。"
         },
         {
           "repo": "nextlevelbuilder/ui-ux-pro-max-skill",
-          "stars": 175913,
+          "stars": 176698,
           "lang": "Python",
           "pushed": "2026-12-29",
           "desc": "An AI skill that provides design intelligence for building professional UI/UX across multiple platforms.",
@@ -235,9 +236,9 @@ window.__TOPICS = {
         },
         {
           "repo": "Graphify-Labs/graphify",
-          "stars": 166580,
+          "stars": 167202,
           "lang": "Python",
-          "pushed": "2026-12-29",
+          "pushed": "2026-12-30",
           "desc": "Turn any codebase, with its docs, SQL schemas, configs, and PDFs, into a queryable knowledge graph. A /graphify skill for Claude Code, Cursor, Codex, and Gemini CLI: local deterministic AST parsing, e",
           "descZh": "将任何代码库及其文档、SQL 架构、配置文件和 PDF 文件转换为可查询的知识图谱。适用于 Claude Code、Cursor、Codex 和 Gemini CLI 的 /graphify 技能：本地确定性 AST 解析，e"
         }
@@ -248,52 +249,52 @@ window.__TOPICS = {
       "zh": "AI 编程",
       "en": "AI Coding",
       "color": "#34d399",
-      "total": 2827,
+      "total": 2849,
       "stale": false,
       "items": [
         {
           "repo": "rtk-ai/rtk",
-          "stars": 91739,
+          "stars": 91900,
           "lang": "Rust",
-          "pushed": "2026-12-29",
+          "pushed": "2026-12-31",
           "desc": "CLI proxy that reduces LLM token consumption by 60-90% on common dev commands. Single Rust binary, zero dependencies",
           "descZh": "CLI 代理，可将常见开发命令的 LLM token 消耗量降低 60-90%。单个Rust二进制文件，零依赖项"
         },
         {
           "repo": "sickn33/agentic-awesome-skills",
-          "stars": 55925,
+          "stars": 56048,
           "lang": "Python",
-          "pushed": "2026-12-29",
+          "pushed": "2026-12-30",
           "desc": "4,039+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins.",
           "descZh": "超过 4,039 项可重复使用的人工智能代理技能，适用于 Claude Code、Codex、Cursor 和 Gemini CLI。AAS Core 新增了本地目录发现、代理所有选择和计划预览功能。CLI、MCP 和插件。"
         },
         {
           "repo": "codewhale-hq/Codewhale",
-          "stars": 41313,
+          "stars": 41309,
           "lang": "Rust",
-          "pushed": "2026-12-30",
+          "pushed": "2026-12-31",
           "desc": "Open-source agent for terminal, web, and desktop. Contributions always welcome!",
           "descZh": "适用于终端、网页和桌面的开源代理。我们始终欢迎您的贡献！"
         },
         {
           "repo": "medusajs/medusa",
-          "stars": 37967,
+          "stars": 37971,
           "lang": "TypeScript",
-          "pushed": "2026-12-30",
+          "pushed": "2026-12-31",
           "desc": "The world's most flexible commerce platform for agents and developers",
           "descZh": "面向智能体和开发商的全球最灵活的商务平台"
         },
         {
           "repo": "tirth8205/code-review-graph",
-          "stars": 33329,
+          "stars": 33341,
           "lang": "Python",
-          "pushed": "2026-12-29",
+          "pushed": "2026-12-31",
           "desc": "Local-first code intelligence graph for MCP and CLI. Builds a persistent map of your codebase so AI coding tools read only what matters, with benchmarked context reductions on reviews and large-repo w",
           "descZh": "面向 MCP 和 CLI 的本地优先代码智能图。构建代码库的持久映射，使 AI 编码工具仅读取重要内容，并在代码评审和大型代码库中实现基准化的上下文缩减。"
         },
         {
           "repo": "oraios/serena",
-          "stars": 32625,
+          "stars": 32647,
           "lang": "Python",
           "pushed": "2026-12-28",
           "desc": "A powerful MCP toolkit for coding, providing semantic retrieval and editing capabilities - the IDE for your agent",
@@ -306,19 +307,19 @@ window.__TOPICS = {
       "zh": "编程智能体",
       "en": "Coding Agent",
       "color": "#60a5fa",
-      "total": 3170,
+      "total": 3190,
       "stale": false,
       "items": [
         {
           "repo": "ccch1mneyyy/dsh-Go",
-          "stars": 84923,
+          "stars": 86134,
           "lang": "Dart",
           "pushed": "2026-12-30",
           "desc": "dsh-go — DeepSeek Harness Claude Code Codex Antigravity等Agent装进口袋：手机本机运行，也能遥控你的电脑。"
         },
         {
           "repo": "openinterpreter/openinterpreter",
-          "stars": 69158,
+          "stars": 69164,
           "lang": "Rust",
           "pushed": "2026-12-28",
           "desc": "Free, open-source AI agent for your desktop and terminal. An alternative to Claude Cowork and ChatGPT Work that runs open models through OpenRouter, local models, or your own provider.",
@@ -326,31 +327,31 @@ window.__TOPICS = {
         },
         {
           "repo": "hesreallyhim/awesome-claude-code",
-          "stars": 61063,
+          "stars": 61120,
           "lang": "Python",
-          "pushed": "2026-12-30",
+          "pushed": "2026-12-31",
           "desc": "A hand-picked collection of the finest of resources for the most awesome of agents, Claude Code, the undisputed champion of coding companions, from the unstoppable team at Anthropic PBC (no affiliatio",
           "descZh": "这是为最优秀的代理人精心挑选的一系列顶级资源，由编码伙伴中无可争议的冠军 Claude Code 提供，来自 Anthropic PBC 无往不胜的团队（无关联关系）。"
         },
         {
           "repo": "codewhale-hq/Codewhale",
-          "stars": 41313,
+          "stars": 41309,
           "lang": "Rust",
-          "pushed": "2026-12-30",
+          "pushed": "2026-12-31",
           "desc": "Open-source agent for terminal, web, and desktop. Contributions always welcome!",
           "descZh": "适用于终端、网页和桌面的开源代理。我们始终欢迎您的贡献！"
         },
         {
           "repo": "QwenLM/qwen-code",
-          "stars": 31688,
+          "stars": 31720,
           "lang": "TypeScript",
-          "pushed": "2026-12-30",
+          "pushed": "2026-12-31",
           "desc": "Open-source AI coding agent for terminal, IDE, desktop, browser & chat — MCP, subagents, skills, multi-model (OpenAI/Anthropic/Gemini/Qwen) & SDK.",
           "descZh": "适用于终端、IDE、桌面、浏览器和聊天的开源 AI 编码智能体——MCP、子代理、技能、多模型（OpenAI/Anthropic/Gemini/Qwen）和 SDK。"
         },
         {
           "repo": "OthmanAdi/planning-with-files",
-          "stars": 28868,
+          "stars": 28892,
           "lang": "Python",
           "pushed": "2026-12-29",
           "desc": "Planning with Files (PWF) is a Markdown planning skill for AI coding agents. Resume work after a context reset, keep parallel tasks separate and record what was tested. Works with Claude Code, Codex, ",
@@ -363,19 +364,19 @@ window.__TOPICS = {
       "zh": "上下文工程",
       "en": "Context Engineering",
       "color": "#fb923c",
-      "total": 1199,
+      "total": 1187,
       "stale": false,
       "items": [
         {
           "repo": "Snailclimb/JavaGuide",
-          "stars": 160045,
+          "stars": 160089,
           "lang": "JavaScript",
           "pushed": "2026-12-29",
-          "desc": "从 Java 面试到后端 + AI 全栈开发，覆盖 Java、Go、Python、计算机基础、数据库、分布式、高并发、系统设计、AI 应用开发和 AI 编程。"
+          "desc": "从 Java 面试到后端 + AI 全栈开发，覆盖 Java、Go、Python、计算机基础、数据库、分布式、高并发、系统设计、AI 应用开发和 Agent 面试。"
         },
         {
           "repo": "infiniflow/ragflow",
-          "stars": 96776,
+          "stars": 97243,
           "lang": "Go",
           "pushed": "2026-12-30",
           "desc": "RAGFlow is an agent-native database: a Retrieval-Augmented Generation (RAG) engine that grew into context infrastructure.",
@@ -383,7 +384,7 @@ window.__TOPICS = {
         },
         {
           "repo": "headroomlabs-ai/headroom",
-          "stars": 82768,
+          "stars": 82827,
           "lang": "Python",
           "pushed": "2026-12-30",
           "desc": "Compress tool outputs, logs, files, and RAG chunks before they reach the LLM. 20% fewer tokens for coding agents, 60-95% fewer tokens for JSON, same answers. Library, proxy, MCP server.",
@@ -391,15 +392,15 @@ window.__TOPICS = {
         },
         {
           "repo": "Fission-AI/OpenSpec",
-          "stars": 78078,
+          "stars": 78117,
           "lang": "TypeScript",
-          "pushed": "2026-12-29",
+          "pushed": "2026-12-31",
           "desc": "Spec-driven development (SDD) for AI coding assistants.",
           "descZh": "面向人工智能编码助手的规范驱动开发（SDD）。"
         },
         {
           "repo": "shanraisshan/claude-code-best-practice",
-          "stars": 76956,
+          "stars": 77136,
           "lang": "HTML",
           "pushed": "2026-12-30",
           "desc": "from vibe coding to agentic engineering - practice makes claude perfect",
@@ -407,9 +408,9 @@ window.__TOPICS = {
         },
         {
           "repo": "bmad-code-org/BMAD-METHOD",
-          "stars": 57517,
+          "stars": 57563,
           "lang": "Python",
-          "pushed": "2026-12-28",
+          "pushed": "2026-12-31",
           "desc": "Breakthrough Method for Agile Ai Driven Development",
           "descZh": "敏捷人工智能驱动开发的突破性方法"
         }
@@ -420,28 +421,28 @@ window.__TOPICS = {
       "zh": "规格驱动开发",
       "en": "Spec-Driven Development",
       "color": "#c084fc",
-      "total": 863,
+      "total": 871,
       "stale": false,
       "items": [
         {
           "repo": "Fission-AI/OpenSpec",
-          "stars": 78078,
+          "stars": 78117,
           "lang": "TypeScript",
-          "pushed": "2026-12-29",
+          "pushed": "2026-12-31",
           "desc": "Spec-driven development (SDD) for AI coding assistants.",
           "descZh": "面向人工智能编码助手的规范驱动开发（SDD）。"
         },
         {
           "repo": "bmad-code-org/BMAD-METHOD",
-          "stars": 57517,
+          "stars": 57563,
           "lang": "Python",
-          "pushed": "2026-12-28",
+          "pushed": "2026-12-31",
           "desc": "Breakthrough Method for Agile Ai Driven Development",
           "descZh": "敏捷人工智能驱动开发的突破性方法"
         },
         {
           "repo": "zeromicro/go-zero",
-          "stars": 33490,
+          "stars": 33491,
           "lang": "Go",
           "pushed": "2026-12-30",
           "desc": "A cloud-native Go microservices framework with cli tool for productivity.",
@@ -449,25 +450,25 @@ window.__TOPICS = {
         },
         {
           "repo": "google/elephant-goldfish-model",
-          "stars": 28674,
+          "stars": 28746,
           "lang": "Python",
-          "pushed": "2026-12-29",
+          "pushed": "2026-12-30",
           "desc": "Open-source plugin for designing and reviewing software with agents",
           "descZh": "用于使用代理设计和审查软件的开源插件"
         },
         {
           "repo": "open-gsd/gsd-core",
-          "stars": 12712,
+          "stars": 12740,
           "lang": "JavaScript",
-          "pushed": "2026-12-30",
+          "pushed": "2026-12-31",
           "desc": "Spec-driven workflow that takes AI coding agents from plan to verified ship. Claude Code and other runtimes.",
           "descZh": "以规范为导向的工作流，将 AI 编码智能体从规划阶段带到经过验证的交付阶段。Claude Code 和其他运行时。"
         },
         {
           "repo": "Gentleman-Programming/gentle-ai",
-          "stars": 10155,
+          "stars": 10169,
           "lang": "Go",
-          "pushed": "2026-12-30",
+          "pushed": "2026-12-31",
           "desc": "Gentle-AI configures the AI coding agents you already use: Claude Code, Cursor, OpenCode, Codex, Pi, and more. Choose persistent memory, Organic-Driven Development, curated skills, MCP servers, person",
           "descZh": "Gentle-AI 可配置您已在使用的 AI 编程代理：Claude Code、Cursor、OpenCode、Codex、Pi 等。选择持久记忆、有机驱动开发、精选技能、MCP 服务器、个人"
         }

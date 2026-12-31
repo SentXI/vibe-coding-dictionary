@@ -446,16 +446,70 @@
       "at": "2026-12-30T03:01:58.518Z"
     },
     "thisnick/agent-wechat": {
-      "h": "782891e3f4b1ad",
-      "zh": "适用于桌面端、命令行界面、API 和 AI 智能体的开源微信客户端替代方案（OpenClaw）· 开源微信客户端",
-      "src": "mymemory",
-      "at": "2026-12-30T03:01:59.565Z"
+      "h": "6b2d38c5df54ea",
+      "zh": "暂停了。更新：thisnick.me/updates",
+      "src": "google",
+      "at": "2026-12-31T02:10:17.777Z"
     },
     "langbot-app/langbot": {
       "h": "7df10699f56248",
       "zh": "在您的聊天中工作的 AI 智能体 - 让 AI 在对话里干活 / 工作流、智能体、知识库、插件 / Discord / Slack / LINE / Telegram / 微信（企业微信、企微智能机器人、公众号）/ 飞书 / 钉钉 / QQ / WhatsApp / Matrix 等平台的机器人，例如与 ChatGPT（GPT Astra）集成……",
       "src": "mymemory",
       "at": "2026-12-30T03:02:00.921Z"
+    },
+    "addyosmani/agent-skills": {
+      "h": "f28264181fbbb4",
+      "zh": "AI 编码智能体的生产级工程技能。",
+      "src": "google",
+      "at": "2026-12-31T02:10:07.435Z"
+    },
+    "openbmb/voxcpm": {
+      "h": "c1c9448f1adb21",
+      "zh": "VoxCPM2：用于多语言语音生成、创意语音设计和逼真克隆的无分词器 TTS",
+      "src": "google",
+      "at": "2026-12-31T02:10:17.629Z"
+    },
+    "coreyhaines31/marketingskills": {
+      "h": "9b4d064a6bafde",
+      "zh": "Claude Code 和 AI 智能体的营销技巧。 CRO、文案、SEO、分析和增长工程。",
+      "src": "google",
+      "at": "2026-12-31T02:10:17.936Z"
+    },
+    "firecrawl/firecrawl": {
+      "h": "78be487a730c1c",
+      "zh": "Firecrawl 是让您的座席变得更聪明的知识基础设施。它将您的代理连接到网络以及我们的图书馆 Alexandria。",
+      "src": "google",
+      "at": "2026-12-31T02:10:18.087Z"
+    },
+    "obra/superpowers": {
+      "h": "406416e89aff10",
+      "zh": "有效的代理技能框架和软件开发方法。",
+      "src": "google",
+      "at": "2026-12-31T02:10:18.244Z"
+    },
+    "physicsdolphin/nv-uefi-unlocker": {
+      "h": "86bec5add86d0d",
+      "zh": "适用于 Windows Linux Hackintosh 和所有 EFI 可启动系统 (Rust) 的 UEFI 预驱动程序 NVIDIA GPU 解锁器（SS+rebar+GPC/TPC 等）：SEC2 洗涤器 -> FWSEC/WPR2 -> 签名启动器 -> 通用任意 PLM 攻击 falcgen 有效负载。已验证...",
+      "src": "google",
+      "at": "2026-12-31T02:10:19.382Z"
+    },
+    "yushui2022/moltskin-browser": {
+      "h": "e52111866a765d",
+      "zh": "基于修补的 Chromium 构建的开源反检测指纹浏览器 — 用于 AI 智能体的隔离配置文件、代理和本地运行时（Claude、GPT/Codex、Antigravity 和 MCP）。",
+      "src": "google",
+      "at": "2026-12-31T02:10:19.537Z"
+    },
+    "togg53192-cmd/jailbreaks": {
+      "h": "4bc145a005c35d",
+      "zh": "我所有越狱的列表",
+      "src": "google",
+      "at": "2026-12-31T02:10:20.113Z"
+    },
+    "anhao/ai-pose-gallery-zh": {
+      "h": "a1d3862feb1dc4",
+      "zh": "开源 AI 角色参考工作台和 ComfyUI 插件 — 4 合 1 图库，包含 1,000 个原始角色表（3 视图 + 服装分解）、姿势（深度）、服装和肖像 + GPT Image、Gemini、Qwen、Doubao、PixAI 和 ComfyUI Studio（中文...",
+      "src": "google",
+      "at": "2026-12-31T02:10:22.675Z"
     }
   }
 }
