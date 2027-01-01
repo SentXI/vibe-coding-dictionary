@@ -128,10 +128,10 @@
       "at": "2026-12-30T02:54:47.555Z"
     },
     "sickn33/agentic-awesome-skills": {
-      "h": "e8e169efba3964",
-      "zh": "超过 4,039 项可重复使用的人工智能代理技能，适用于 Claude Code、Codex、Cursor 和 Gemini CLI。AAS Core 新增了本地目录发现、代理所有选择和计划预览功能。CLI、MCP 和插件。",
-      "src": "mymemory",
-      "at": "2026-12-30T02:54:55.103Z"
+      "h": "55c845db716405",
+      "zh": "超过 4,077 个可重复使用的 AI 智能体技能，适用于 Claude Code、Codex、Cursor 和 Gemini CLI。 AAS Core 添加了本地目录发现、代理拥有的选择和计划预览。 CLI、MCP 和插件。",
+      "src": "google",
+      "at": "2027-01-01T01:14:42.054Z"
     },
     "codewhale-hq/codewhale": {
       "h": "dfd05190f3f8f4",
@@ -170,10 +170,10 @@
       "at": "2026-12-30T02:55:47.786Z"
     },
     "shinyobjectz/raea": {
-      "h": "f6a19da8b8dcaa",
-      "zh": "Render Anything引擎：告诉您的AI要制作什么。视频、动态图形、3D 和游戏，以 React 和 TypeScript 的形式呈现，在您自己的 GPU 上渲染。Rust + Bevy、macOS、Linux 和 Windows。",
-      "src": "mymemory",
-      "at": "2026-12-30T02:55:55.199Z"
+      "h": "f9210b3c6e085f",
+      "zh": "渲染任何引擎：告诉你的人工智能要做什么。 TypeScript 中的视频、动态图形、3D 和游戏，以及 Solid 和 Three.js，在您自己的 GPU 上渲染。 macOS、Linux 和 Windows。",
+      "src": "google",
+      "at": "2027-01-01T01:14:48.115Z"
     },
     "infiniflow/ragflow": {
       "h": "70a54a1b96c682",
@@ -510,6 +510,36 @@
       "zh": "开源 AI 角色参考工作台和 ComfyUI 插件 — 4 合 1 图库，包含 1,000 个原始角色表（3 视图 + 服装分解）、姿势（深度）、服装和肖像 + GPT Image、Gemini、Qwen、Doubao、PixAI 和 ComfyUI Studio（中文...",
       "src": "google",
       "at": "2026-12-31T02:10:22.675Z"
+    },
+    "keygraphhq/shannon": {
+      "h": "c05ed5a2c68ef0",
+      "zh": "Shannon 是一位针对 Web 应用程序和 API 的 AI 渗透测试人员。它会分析您的源代码，识别攻击向量，并执行真正的漏洞利用，以在漏洞到达生产环境之前证明它们。",
+      "src": "google",
+      "at": "2027-01-01T01:14:47.813Z"
+    },
+    "soxoj/maigret": {
+      "h": "940b91066e3d6f",
+      "zh": "🕵️‍♂️ 从 30K 个网站按用户名收集某人的档案",
+      "src": "google",
+      "at": "2027-01-01T01:14:47.966Z"
+    },
+    "hatchet-dev/hatchet": {
+      "h": "2e5d85754cd03a",
+      "zh": "🪓 用于后台任务、AI 智能体和持久工作流程的编排引擎",
+      "src": "google",
+      "at": "2027-01-01T01:14:48.265Z"
+    },
+    "bytedance/deer-flow": {
+      "h": "43c34c4ce29f44",
+      "zh": "一个开源的长期 SuperAgent 工具，用于研究、编码和创建。借助沙箱、内存、工具、技能、子代理和消息网关，它可以处理可能需要几分钟到几小时的不同级别的任务。",
+      "src": "google",
+      "at": "2027-01-01T01:14:48.413Z"
+    },
+    "openbmb/minicpm-o": {
+      "h": "2602af9d35fa46",
+      "zh": "在思考和行动时看、听、说。",
+      "src": "google",
+      "at": "2027-01-01T01:14:48.561Z"
     }
   }
 }
