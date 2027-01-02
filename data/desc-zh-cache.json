@@ -158,10 +158,10 @@
       "at": "2026-12-30T02:55:24.978Z"
     },
     "0x0funky/agent-sprite-forge": {
-      "h": "779be64d65f1ad",
-      "zh": "Agent 的技能可以将请求转化为 2D 游戏画面：角色、动作、地图，现在还可以转化为您可以在浏览器中游玩的完整游戏。",
-      "src": "mymemory",
-      "at": "2026-12-30T02:55:40.434Z"
+      "h": "98c73cf1fbfee3",
+      "zh": "制作 2D 游戏资产的代理技能：像素艺术角色、精灵表、角色动画、图块地图、效果以及您可以在浏览器中玩的整个游戏。用于 Claude Code、Codex、Grok 和 Antigravity 的 AI 精灵生成器，可导出……",
+      "src": "google",
+      "at": "2027-01-02T01:07:06.114Z"
     },
     "bittersecurity/decepticon": {
       "h": "8c0f635c43f813",
@@ -290,10 +290,10 @@
       "at": "2026-12-30T02:58:25.695Z"
     },
     "baarai/artex": {
-      "h": "7295c0e90465e9",
-      "zh": "ARTEX：人工智能自主渗透测试系统。自托管、不依赖特定模型、有证据支持的发现结果。Autumn-27/ARTEX 的社区延续项目，AGPL-3.0。",
-      "src": "mymemory",
-      "at": "2026-12-30T02:58:33.117Z"
+      "h": "e1cb8166611369",
+      "zh": "自托管自主渗透测试平台，具有可重放的证明包、确定性 Go 验证器和隔离沙箱。",
+      "src": "google",
+      "at": "2027-01-02T01:07:08.795Z"
     },
     "openai/plugins": {
       "h": "f2fe637f60999d",
@@ -540,6 +540,60 @@
       "zh": "在思考和行动时看、听、说。",
       "src": "google",
       "at": "2027-01-01T01:14:48.561Z"
+    },
+    "t8y2/motty": {
+      "h": "30bb88a608aad2",
+      "zh": "SSH、SFTP、端口转发、VNC/RDP、AI 助手和 MCP 在一个本机窗口中 — Viva 上的桌面应用程序，无 Web 视图。还通过 Docker 在浏览器中运行。",
+      "src": "google",
+      "at": "2027-01-02T01:07:01.821Z"
+    },
+    "alexsjones/llmfit": {
+      "h": "2a9691f8b1f4e5",
+      "zh": "数百个模型和提供商。一个命令即可查找您的硬件上运行的内容。",
+      "src": "google",
+      "at": "2027-01-02T01:07:01.967Z"
+    },
+    "google/osv-scanner": {
+      "h": "71497d1f293a44",
+      "zh": "用 Go 编写的漏洞扫描器，使用 https://osv.dev 提供的数据",
+      "src": "google",
+      "at": "2027-01-02T01:07:02.118Z"
+    },
+    "ladybirdbrowser/ladybird": {
+      "h": "5bc87e85c8ba0c",
+      "zh": "真正独立的网络浏览器",
+      "src": "google",
+      "at": "2027-01-02T01:07:02.262Z"
+    },
+    "huggingface/speech-to-speech": {
+      "h": "4cab09275ae955",
+      "zh": "使用开源模型构建语音代理",
+      "src": "google",
+      "at": "2027-01-02T01:07:02.406Z"
+    },
+    "nvidia/skillevaluator": {
+      "h": "72027135b0ade5",
+      "zh": "用于评估人工智能代理技能和插件的多层框架，包括质量门、安全扫描、线束兼容性检查、语义重叠检测、综合评估数据集生成和实时代理评估……",
+      "src": "google",
+      "at": "2027-01-02T01:07:03.148Z"
+    },
+    "davidhdev/react-bits": {
+      "h": "187436db14ad93",
+      "zh": "最大的动画、交互式和可定制 React & Next.js 组件开源库，用于构建出色的 Web 产品和体验。专为人类和人工智能代理而构建。",
+      "src": "google",
+      "at": "2027-01-02T01:07:03.294Z"
+    },
+    "nvidia/warp": {
+      "h": "f16f0de475946b",
+      "zh": "用于 GPU 加速模拟、机器人和机器学习的 Python 框架。",
+      "src": "google",
+      "at": "2027-01-02T01:07:06.260Z"
+    },
+    "artemnovitckii/claude-animation-skills": {
+      "h": "e787d28fd49acb",
+      "zh": "十六种Claude Code技能可以为卷轴制作动画，无需素材：PS2、Sims、Roblox、Anthropic、Vox、低多边形、Minecraft、Kurzgesagt 等。输入技能名称和您的想法。",
+      "src": "google",
+      "at": "2027-01-02T01:07:08.940Z"
     }
   }
 }
